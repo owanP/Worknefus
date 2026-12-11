@@ -1,0 +1,4562 @@
+
+/* =====================================
+   WORKNEFUS AI - GLOBAL STYLE
+===================================== */
+
+* {
+    box-sizing: border-box;
+}
+
+:root {
+    --primary: #087f78;
+    --primary-dark: #075e59;
+    --primary-light: #e5f4f1;
+    --background: #f3f7f7;
+    --surface: #ffffff;
+    --text: #193b3b;
+    --muted: #718585;
+    --border: #dce8e6;
+    --danger: #d9534f;
+}
+
+body {
+    margin: 0;
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: var(--background);
+    color: var(--text);
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+/* =====================================
+   HEADER
+===================================== */
+
+header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    padding: 20px 5%;
+    background: var(--surface);
+    border-bottom: 1px solid var(--border);
+}
+
+header h1 {
+    margin: 0;
+    font-size: 23px;
+    font-weight: 750;
+    color: var(--primary-dark);
+}
+
+header p {
+    margin: 3px 0 0;
+    color: var(--muted);
+}
+
+/* =====================================
+   MAIN CONTENT
+===================================== */
+
+main {
+    width: 100%;
+    max-width: 1450px;
+    margin: auto;
+    padding: 30px 4%;
+}
+
+h2 {
+    margin: 18px 0 4px;
+    font-size: 25px;
+}
+
+h3 {
+    margin: 0;
+    font-size: 17px;
+}
+
+#deskripsi {
+    color: var(--muted);
+    margin-top: 0;
+    margin-bottom: 22px;
+}
+
+/* =====================================
+   BUTTONS
+===================================== */
+
+button {
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    border: none;
+    border-radius: 9px;
+    padding: 11px 17px;
+    background: var(--primary);
+    color: white;
+    transition: 0.2s ease;
+}
+
+button:hover {
+    background: var(--primary-dark);
+    transform: translateY(-1px);
+}
+
+button:disabled {
+    opacity: 0.55;
+    cursor: not-allowed;
+    transform: none;
+}
+
+button.sekunder {
+    background: white;
+    color: var(--text);
+    border: 1px solid var(--border);
+}
+
+button.sekunder:hover {
+    background: var(--primary-light);
+}
+
+/* =====================================
+   AGENT CARDS
+===================================== */
+
+.kartu {
+    display: grid;
+    grid-template-columns: repeat(
+        auto-fit,
+        minmax(260px, 1fr)
+    );
+    gap: 20px;
+}
+
+.kartu[hidden] {
+    display: none;
+}
+
+.kartu button {
+    min-height: 145px;
+    padding: 22px;
+    text-align: left;
+    background: white;
+    color: var(--text);
+    border: 1px solid var(--border);
+    border-left: 5px solid var(--c, var(--primary));
+    box-shadow: 0 3px 12px rgba(20, 60, 60, 0.05);
+}
+
+.kartu button:hover {
+    background: var(--primary-light);
+    transform: translateY(-3px);
+}
+
+.kartu button strong {
+    display: block;
+    font-size: 17px;
+    margin-bottom: 8px;
+}
+
+.kartu button span {
+    display: block;
+    color: var(--muted);
+    font-weight: 400;
+}
+
+.kartu button em {
+    display: block;
+    margin-top: 12px;
+    color: var(--primary);
+    font-size: 12px;
+    font-style: normal;
+}
+
+/* =====================================
+   WORKSPACE TWO COLUMNS
+===================================== */
+
+.workspace {
+    display: grid;
+    grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.05fr);
+    gap: 22px;
+    align-items: stretch;
+    margin-top: 20px;
+}
+
+.surface {
+    min-width: 0;
+    background: white;
+    border: 1px solid var(--border);
+    border-radius: 15px;
+    box-shadow: 0 4px 18px rgba(20, 60, 60, 0.045);
+    overflow: hidden;
+}
+
+.surface-heading {
+    padding: 20px;
+    border-bottom: 1px solid var(--border);
+}
+
+.surface-heading p {
+    margin: 5px 0 0;
+    color: var(--muted);
+    font-size: 13px;
+}
+
+/* =====================================
+   FORM PANEL
+===================================== */
+
+.form-card {
+    padding-bottom: 20px;
+}
+
+#menu {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    padding: 15px 20px 0;
+}
+
+#menu button {
+    background: #f0f5f4;
+    color: var(--text);
+    border: 1px solid var(--border);
+    padding: 8px 13px;
+    font-size: 12px;
+}
+
+#menu button.aktif {
+    background: var(--primary);
+    color: white;
+    border-color: var(--primary);
+}
+
+#form {
+    display: grid;
+    gap: 15px;
+    padding: 20px;
+    background: white;
+}
+
+#form label,
+label {
+    display: grid;
+    gap: 7px;
+    font-weight: 600;
+    font-size: 13px;
+}
+
+input,
+select,
+textarea {
+    width: 100%;
+    padding: 11px 12px;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    background: white;
+    font-family: inherit;
+    font-size: 14px;
+    color: var(--text);
+    outline: none;
+    transition: 0.2s;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    border-color: var(--primary);
+    box-shadow: 0 0 0 3px rgba(8, 127, 120, 0.10);
+}
+
+textarea {
+    resize: vertical;
+    min-height: 85px;
+}
+
+#form button[type="submit"] {
+    width: 100%;
+    margin-top: 5px;
+}
+
+/* =====================================
+   FORM RESULT
+===================================== */
+
+#hasil:not(:empty) {
+    margin: 0 20px;
+    padding: 16px;
+    border-radius: 10px;
+    background: var(--primary-light);
+    border-left: 4px solid var(--primary);
+    overflow-wrap: anywhere;
+}
+
+#hasil.error {
+    background: #fff0ef;
+    border-color: var(--danger);
+}
+
+#hasil small {
+    display: block;
+    margin-top: 10px;
+    color: var(--muted);
+}
+
+#hasil .tombol {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 12px;
+}
+
+/* =====================================
+   CHAT PANEL
+===================================== */
+
+.chat-card {
+    display: flex;
+    flex-direction: column;
+    min-height: 570px;
+    height: 100%;
+}
+
+.chat-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+}
+
+.status-online {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    padding: 6px 10px;
+    background: #e8f7ef;
+    color: #24834d;
+    border-radius: 20px;
+    font-size: 11px;
+    white-space: nowrap;
+}
+
+.status-online i {
+    width: 7px;
+    height: 7px;
+    background: #28a766;
+    border-radius: 50%;
+}
+
+.chat-messages {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    gap: 15px;
+    padding: 22px;
+    min-height: 350px;
+    max-height: 570px;
+    overflow-y: auto;
+    background: #fbfdfd;
+}
+
+.chat-bubble {
+    max-width: 85%;
+    padding: 12px 15px;
+    border-radius: 12px;
+    font-size: 13px;
+    overflow-wrap: anywhere;
+}
+
+.chat-bubble.assistant {
+    align-self: flex-start;
+    background: #edf4f3;
+    color: var(--text);
+    border-bottom-left-radius: 3px;
+}
+
+.chat-bubble.user {
+    align-self: flex-end;
+    background: var(--primary);
+    color: white;
+    border-bottom-right-radius: 3px;
+}
+
+.chat-sender {
+    display: block;
+    margin-bottom: 5px;
+    font-size: 11px;
+    font-weight: 700;
+    opacity: 0.75;
+}
+
+.chat-composer {
+    display: flex;
+    align-items: flex-end;
+    gap: 10px;
+    padding: 15px;
+    border-top: 1px solid var(--border);
+    background: white;
+}
+
+.chat-composer textarea {
+    flex: 1;
+    min-height: 43px;
+    max-height: 110px;
+    resize: vertical;
+}
+
+.chat-composer button {
+    min-width: 75px;
+    height: 43px;
+}
+
+.chat-note {
+    margin: 0;
+    padding: 0 15px 13px;
+    color: var(--muted);
+    font-size: 11px;
+}
+
+/* =====================================
+   DATA DIALOG
+===================================== */
+
+dialog {
+    width: min(950px, 94vw);
+    max-height: 85vh;
+    border: none;
+    border-radius: 14px;
+    padding: 0;
+    box-shadow: 0 15px 50px rgba(0, 0, 0, 0.2);
+}
+
+dialog::backdrop {
+    background: rgba(10, 35, 35, 0.45);
+}
+
+.dlg-kepala {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 12px;
+    padding: 17px;
+    border-bottom: 1px solid var(--border);
+}
+
+.dlg-kepala h2 {
+    margin: 0;
+    font-size: 18px;
+}
+
+#tab {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    flex: 1;
+}
+
+#tab button {
+    background: white;
+    color: var(--text);
+    border: 1px solid var(--border);
+    padding: 8px 11px;
+}
+
+#tab button.aktif {
+    background: var(--primary-light);
+    color: var(--primary-dark);
+}
+
+.tabel {
+    padding: 18px;
+    overflow: auto;
+    max-height: 65vh;
+}
+
+.tabel table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 13px;
+}
+
+.tabel th,
+.tabel td {
+    text-align: left;
+    padding: 10px;
+    border-bottom: 1px solid var(--border);
+}
+
+/* =====================================
+   RESPONSIVE TABLET
+===================================== */
+
+@media (max-width: 900px) {
+    .workspace {
+        grid-template-columns: 1fr;
+    }
+
+    .chat-card {
+        min-height: 520px;
+    }
+}
+
+/* =====================================
+   RESPONSIVE MOBILE
+===================================== */
+
+@media (max-width: 600px) {
+    header {
+        padding: 16px;
+    }
+
+    header h1 {
+        font-size: 20px;
+    }
+
+    main {
+        padding: 20px 13px;
+    }
+
+    .kartu {
+        grid-template-columns: 1fr;
+    }
+
+    .chat-heading {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .chat-messages {
+        padding: 15px;
+    }
+
+    .chat-composer {
+        padding: 10px;
+    }
+
+    .dlg-kepala {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+}
+
+/* PERBAIKAN LAYOUT FORM DAN CHAT */
+
+[hidden] {
+    display: none !important;
+}
+
+main {
+    max-width: 1450px !important;
+    width: 100%;
+}
+
+#workspace {
+    display: grid;
+    grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.05fr);
+    gap: 22px;
+    align-items: stretch;
+}
+
+#form-card,
+#chat-card {
+    min-width: 0;
+    background: white;
+    border: 1px solid #dce8e6;
+    border-radius: 15px;
+    overflow: hidden;
+}
+
+#chat-card {
+    display: flex;
+    flex-direction: column;
+    min-height: 570px;
+}
+
+@media (max-width: 900px) {
+    #workspace {
+        grid-template-columns: 1fr;
+    }
+}
+
+
+/* =====================================
+   WORKNEFUS AI - VISUAL REFINEMENT
+===================================== */
+
+/* Latar belakang */
+body {
+    background:
+        radial-gradient(circle at top left, #e8f5f3 0, transparent 35%),
+        #f4f7f8;
+}
+
+/* Area utama */
+main {
+    max-width: 1500px !important;
+    padding: 32px 4%;
+}
+
+/* Judul agent */
+h2 {
+    font-size: 27px;
+    font-weight: 750;
+    letter-spacing: -0.5px;
+}
+
+#deskripsi {
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+/* Kartu enam agent */
+.kartu {
+    gap: 22px;
+}
+
+.kartu button {
+    position: relative;
+    min-height: 165px;
+    padding: 24px;
+    border-radius: 16px;
+    box-shadow: 0 5px 18px rgba(25, 59, 59, 0.055);
+    transition: all 0.22s ease;
+}
+
+.kartu button:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 25px rgba(25, 59, 59, 0.10);
+}
+
+.kartu button strong {
+    font-size: 17px;
+    line-height: 1.5;
+}
+
+/* Panel form dan chat */
+#workspace {
+    gap: 24px;
+    margin-top: 24px;
+    align-items: stretch;
+}
+
+#form-card,
+#chat-card {
+    border: 1px solid #e1eae9;
+    border-radius: 17px;
+    box-shadow: 0 6px 24px rgba(25, 59, 59, 0.055);
+    background: #fff;
+}
+
+/* Header panel */
+.surface-heading {
+    padding: 22px 23px;
+    background: linear-gradient(180deg, #ffffff, #fbfdfd);
+}
+
+.surface-heading h3 {
+    font-size: 17px;
+    font-weight: 700;
+}
+
+.surface-heading p {
+    line-height: 1.6;
+}
+
+/* Menu pilihan form */
+#menu {
+    padding: 18px 22px 4px;
+    gap: 9px;
+}
+
+#menu button {
+    border-radius: 9px;
+    padding: 9px 15px;
+    transition: 0.2s ease;
+}
+
+#menu button:hover {
+    background: #e5f4f1;
+    color: var(--primary-dark);
+    transform: translateY(-1px);
+}
+
+#menu button.aktif {
+    box-shadow: 0 3px 9px rgba(8, 127, 120, 0.18);
+}
+
+/* Isi form */
+#form {
+    padding: 22px;
+    gap: 18px;
+    align-content: start;
+}
+
+#form label {
+    color: #294747;
+    gap: 8px;
+}
+
+#form input,
+#form select,
+#form textarea {
+    border-radius: 10px;
+    padding: 12px 13px;
+    background: #fcfefe;
+}
+
+#form button[type="submit"] {
+    min-height: 46px;
+    margin-top: 5px;
+    border-radius: 10px;
+}
+
+/* Hasil proses agent */
+#hasil:not(:empty) {
+    margin: 0 22px 20px;
+    padding: 17px;
+    border-radius: 12px;
+    line-height: 1.7;
+}
+
+/* Panel chat */
+#chat-card {
+    min-height: 620px;
+}
+
+.chat-heading {
+    min-height: 96px;
+}
+
+.chat-messages {
+    flex: 1;
+    min-height: 400px;
+    max-height: 620px;
+    padding: 25px;
+    gap: 17px;
+    background: #f8fbfb;
+}
+
+/* Bubble chat */
+.chat-bubble {
+    max-width: 82%;
+    padding: 13px 16px;
+    border-radius: 14px;
+    line-height: 1.7;
+    font-size: 13px;
+    box-shadow: 0 2px 7px rgba(20, 60, 60, 0.035);
+}
+
+.chat-bubble.assistant {
+    background: #ffffff;
+    border: 1px solid #e5edeb;
+    border-bottom-left-radius: 4px;
+}
+
+.chat-bubble.user {
+    background: var(--primary);
+    border-bottom-right-radius: 4px;
+}
+
+/* Area mengetik chat */
+.chat-composer {
+    padding: 17px;
+    gap: 12px;
+}
+
+.chat-composer textarea {
+    border-radius: 11px;
+    min-height: 45px;
+}
+
+.chat-composer button {
+    border-radius: 10px;
+    min-width: 82px;
+}
+
+/* Semua tombol */
+button {
+    transition:
+        background 0.2s ease,
+        transform 0.2s ease,
+        box-shadow 0.2s ease;
+}
+
+/* Fokus keyboard */
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+    outline: 3px solid rgba(8, 127, 120, 0.18);
+    outline-offset: 2px;
+}
+
+/* Responsif */
+@media (max-width: 900px) {
+    #workspace {
+        grid-template-columns: 1fr;
+    }
+
+    #chat-card {
+        min-height: 520px;
+    }
+}
+
+@media (max-width: 600px) {
+    main {
+        padding: 20px 13px;
+    }
+
+    .kartu button {
+        min-height: 140px;
+    }
+
+    .surface-heading {
+        padding: 18px;
+    }
+
+    #form {
+        padding: 18px;
+    }
+
+    .chat-messages {
+        min-height: 350px;
+        padding: 16px;
+    }
+
+    .chat-bubble {
+        max-width: 92%;
+    }
+}
+
+/* ===== DASHBOARD HOMEPAGE REDESIGN ===== */
+
+main {
+    max-width: 1450px;
+    padding: 42px 4%;
+}
+
+.kartu {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 24px;
+    margin-top: 30px;
+}
+
+.kartu button {
+    min-height: 205px;
+    padding: 26px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: flex-start;
+    gap: 12px;
+    border: 1px solid #e1eae9;
+    border-top: 4px solid var(--c);
+    border-left: 1px solid #e1eae9;
+    border-radius: 16px;
+    background: white;
+    box-shadow: 0 5px 20px rgba(20, 60, 60, .045);
+}
+
+.kartu button::before {
+    content: "AI AGENT";
+    display: inline-block;
+    padding: 5px 10px;
+    border-radius: 6px;
+    background: #edf6f4;
+    color: var(--primary-dark);
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.kartu button strong {
+    font-size: 18px;
+    line-height: 1.4;
+    margin: 0;
+}
+
+.kartu button span {
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+.kartu button em {
+    margin-top: auto;
+    padding-top: 8px;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.kartu button:hover {
+    transform: translateY(-5px);
+    border-color: var(--c);
+    box-shadow: 0 12px 28px rgba(20, 60, 60, .10);
+}
+
+header {
+    padding: 23px 5%;
+    box-shadow: 0 2px 12px rgba(20, 60, 60, .035);
+}
+
+@media (max-width: 1000px) {
+    .kartu {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 600px) {
+    .kartu {
+        grid-template-columns: 1fr;
+    }
+
+    .kartu button {
+        min-height: 175px;
+    }
+}
+
+/* =====================================
+   WORKNEFUS - PREMIUM AGENT CARDS
+===================================== */
+
+.kartu {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 25px;
+    margin-top: 35px;
+}
+
+.kartu button {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+    min-height: 235px;
+    padding: 28px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: flex-start;
+    gap: 13px;
+
+    background: #ffffff;
+    border: 1px solid #e8eeee;
+    border-top: 1px solid #e8eeee;
+    border-left: 4px solid var(--c);
+    border-radius: 19px;
+
+    box-shadow: 0 7px 25px rgba(26, 55, 55, .045);
+    text-align: left;
+    transition: all .25s ease;
+}
+
+/* Lingkaran dekoratif */
+.kartu button::after {
+    content: "";
+    position: absolute;
+    z-index: -1;
+    width: 155px;
+    height: 155px;
+    right: -55px;
+    top: -55px;
+    border-radius: 50%;
+    background: var(--c);
+    opacity: .07;
+    transition: all .3s ease;
+}
+
+/* Ikon agent */
+.kartu button::before {
+    content: "✦";
+    width: 52px;
+    height: 52px;
+    display: grid;
+    place-items: center;
+    border-radius: 15px;
+    background: color-mix(in srgb, var(--c) 12%, white);
+    color: var(--c);
+    font-size: 25px;
+    font-weight: 800;
+    margin-bottom: 5px;
+}
+
+/* Ikon masing-masing agent */
+.kartu button:nth-child(1)::before {
+    content: "☏";
+}
+
+.kartu button:nth-child(2)::before {
+    content: "♙";
+}
+
+.kartu button:nth-child(3)::before {
+    content: "◷";
+}
+
+.kartu button:nth-child(4)::before {
+    content: "✧";
+}
+
+.kartu button:nth-child(5)::before {
+    content: "▤";
+}
+
+.kartu button:nth-child(6)::before {
+    content: "↗";
+}
+
+/* Hilangkan label AI AGENT sebelumnya */
+.kartu button strong {
+    display: block;
+    margin: 0;
+    font-size: 18px;
+    line-height: 1.45;
+    font-weight: 750;
+    color: #193b3a;
+}
+
+.kartu button span {
+    color: #748582;
+    font-size: 13px;
+    line-height: 1.7;
+    max-width: 95%;
+}
+
+.kartu button em {
+    margin-top: auto;
+    padding-top: 8px;
+    color: var(--c);
+    font-size: 13px;
+    font-weight: 750;
+    font-style: normal;
+}
+
+/* Efek hover */
+.kartu button:hover {
+    transform: translateY(-6px);
+    border-color: var(--c);
+    border-left-width: 4px;
+    box-shadow: 0 16px 35px rgba(26, 55, 55, .10);
+}
+
+.kartu button:hover::after {
+    transform: scale(1.5);
+    opacity: .12;
+}
+
+.kartu button:active {
+    transform: translateY(-2px);
+}
+
+/* Responsif */
+@media (max-width: 1000px) {
+    .kartu {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 600px) {
+    .kartu {
+        grid-template-columns: 1fr;
+        gap: 17px;
+    }
+
+    .kartu button {
+        min-height: 205px;
+        padding: 23px;
+    }
+}
+
+/* =====================================
+   WORKNEFUS - COLORFUL CARD THEME
+===================================== */
+
+/* Background halaman */
+body {
+    background:
+        radial-gradient(ellipse at 5% 15%, #dff5f0 0%, transparent 35%),
+        radial-gradient(ellipse at 95% 85%, #eee9ff 0%, transparent 35%),
+        #f5f7fb;
+}
+
+/* Kartu agent */
+.kartu button {
+    background: linear-gradient(
+        135deg,
+        color-mix(in srgb, var(--c) 13%, white),
+        #ffffff 85%
+    );
+
+    border: 1px solid color-mix(in srgb, var(--c) 24%, white);
+    border-left: 5px solid var(--c);
+
+    box-shadow:
+        0 8px 24px color-mix(in srgb, var(--c) 9%, transparent);
+
+    transition: all .3s ease;
+}
+
+/* Ornamen sudut */
+.kartu button::after {
+    background: var(--c);
+    opacity: .13;
+    width: 190px;
+    height: 190px;
+}
+
+/* Ikon agent */
+.kartu button::before {
+    background: color-mix(in srgb, var(--c) 19%, white);
+    color: var(--c);
+    border: 1px solid color-mix(in srgb, var(--c) 22%, white);
+    box-shadow: 0 5px 13px color-mix(in srgb, var(--c) 12%, transparent);
+}
+
+/* Judul */
+.kartu button strong {
+    color: #193b3a;
+}
+
+/* Deskripsi */
+.kartu button span {
+    color: #627572;
+}
+
+/* Link buka formulir */
+.kartu button em {
+    color: var(--c);
+    font-weight: 800;
+}
+
+/* Hover */
+.kartu button:hover {
+    transform: translateY(-7px);
+    background: linear-gradient(
+        135deg,
+        color-mix(in srgb, var(--c) 20%, white),
+        #ffffff 95%
+    );
+
+    box-shadow:
+        0 15px 32px color-mix(in srgb, var(--c) 17%, transparent);
+
+    border-color: color-mix(in srgb, var(--c) 55%, white);
+    border-left: 5px solid var(--c);
+}
+
+.kartu button:hover::after {
+    opacity: .20;
+    transform: scale(1.3);
+}
+
+/* Warna tombol utama */
+button[type="submit"],
+.chat-composer button {
+    background: linear-gradient(135deg, #087f78, #13a69a);
+    box-shadow: 0 5px 14px rgba(8, 127, 120, .17);
+}
+
+button[type="submit"]:hover,
+.chat-composer button:hover {
+    background: linear-gradient(135deg, #066c67, #0b9288);
+}
+
+
+/* ===== WORKNEFUS HEADER ===== */
+
+header {
+    position: relative;
+    overflow: hidden;
+    background: linear-gradient(115deg, #075e59, #087f78 55%, #13a69a);
+    border-bottom: none;
+    padding: 25px 5%;
+    box-shadow: 0 5px 22px rgba(8, 100, 93, .16);
+}
+
+header::after {
+    content: "";
+    position: absolute;
+    width: 240px;
+    height: 240px;
+    border-radius: 50%;
+    right: 12%;
+    top: -155px;
+    background: rgba(255,255,255,.10);
+    pointer-events: none;
+}
+
+header h1,
+header h2 {
+    color: white !important;
+    font-weight: 800;
+    letter-spacing: -.5px;
+}
+
+header p {
+    color: rgba(255,255,255,.82) !important;
+}
+
+header button {
+    background: rgba(255,255,255,.14);
+    color: white;
+    border: 1px solid rgba(255,255,255,.35);
+    border-radius: 10px;
+    backdrop-filter: blur(8px);
+}
+
+header button:hover {
+    background: rgba(255,255,255,.25);
+}
+
+
+/* ===== CHATBOT BACKGROUND ===== */
+
+#chat-card {
+    background: #ffffff;
+    border-radius: 18px;
+    overflow: hidden;
+}
+
+#chat-card .surface-heading,
+#chat-card .chat-heading {
+    background: linear-gradient(110deg, #e5f5f2, #f1f6ff);
+    border-bottom: 1px solid #e0ecea;
+}
+
+.chat-messages {
+    background:
+        radial-gradient(circle at 95% 5%, rgba(8,127,120,.09), transparent 28%),
+        radial-gradient(circle at 5% 95%, rgba(104,80,200,.06), transparent 30%),
+        #f5f9fa !important;
+    padding: 25px;
+}
+
+/* Area mengetik */
+.chat-composer {
+    background: #ffffff;
+    border-top: 1px solid #e6eeed;
+    padding: 17px;
+}
+
+.chat-composer textarea {
+    background: #f8fbfb;
+    border: 1px solid #dce9e7;
+}
+
+.chat-composer textarea:focus {
+    background: white;
+    border-color: #0b9188;
+}
+
+
+/* ===== CHAT MESSAGE DESIGN ===== */
+
+.chat-bubble {
+    padding: 14px 17px;
+    border-radius: 15px;
+    line-height: 1.75;
+    box-shadow: 0 3px 12px rgba(25,60,60,.045);
+}
+
+.chat-bubble.assistant {
+    background: white;
+    color: #294747;
+    border: 1px solid #e1ece9;
+    border-bottom-left-radius: 4px;
+}
+
+.chat-bubble.user {
+    background: linear-gradient(135deg, #087f78, #13a69a);
+    color: white;
+    border: none;
+    border-bottom-right-radius: 4px;
+}
+
+.chat-bubble strong {
+    font-weight: 750;
+}
+
+/* ===== AGENT WORKSPACE HEADER ===== */
+
+#judul {
+    color: #075e59;
+    font-size: 27px;
+    font-weight: 800;
+    letter-spacing: -0.6px;
+    margin-top: 22px;
+}
+
+#deskripsi {
+    color: #718585;
+    font-size: 14px;
+    margin-bottom: 25px;
+}
+
+#kembali {
+    border: 1px solid #dce8e6;
+    background: white;
+    color: #087f78;
+    border-radius: 11px;
+    padding: 10px 17px;
+    transition: .25s ease;
+}
+
+#kembali:hover {
+    background: #e5f4f1;
+    transform: translateX(-3px);
+}
+
+
+/* ===== CHAT WORKSPACE ===== */
+
+.chat-card {
+    border-radius: 18px;
+    border: 1px solid #dce9e7;
+    box-shadow: 0 10px 30px rgba(15, 80, 75, .07);
+    background: white;
+}
+
+.chat-heading {
+    padding: 21px;
+    background: linear-gradient(115deg, #e2f5f1, #edf2ff);
+    border-bottom: 1px solid #dce9e7;
+}
+
+.chat-heading h3 {
+    color: #075e59;
+    font-size: 16px;
+    font-weight: 750;
+}
+
+.chat-messages {
+    background:
+        radial-gradient(circle at 95% 5%, rgba(8,127,120,.10), transparent 30%),
+        radial-gradient(circle at 5% 95%, rgba(104,80,200,.07), transparent 30%),
+        #f6f9fb;
+    padding: 25px;
+    gap: 18px;
+}
+
+
+/* ===== CHAT BUBBLES ===== */
+
+.chat-bubble {
+    max-width: 82%;
+    padding: 15px 17px;
+    border-radius: 15px;
+    font-size: 13px;
+    line-height: 1.8;
+    box-shadow: 0 4px 13px rgba(20,60,60,.055);
+    animation: chatMasuk .25s ease;
+}
+
+.chat-bubble.assistant {
+    background: white;
+    color: #294747;
+    border: 1px solid #e1ece9;
+    border-bottom-left-radius: 4px;
+}
+
+.chat-bubble.user {
+    background: linear-gradient(135deg, #087f78, #13a69a);
+    color: white;
+    border: none;
+    border-bottom-right-radius: 4px;
+}
+
+.chat-sender {
+    color: #087f78;
+    font-weight: 800;
+    margin-bottom: 7px;
+}
+
+@keyframes chatMasuk {
+    from {
+        opacity: 0;
+        transform: translateY(7px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+/* ===== CHAT INPUT ===== */
+
+.chat-composer {
+    padding: 17px;
+    background: white;
+    border-top: 1px solid #e2ecea;
+    gap: 12px;
+}
+
+.chat-composer textarea {
+    border-radius: 12px;
+    background: #f7faf9;
+    border: 1px solid #dce9e7;
+    padding: 13px;
+}
+
+.chat-composer textarea:focus {
+    background: white;
+    border-color: #0b9188;
+    box-shadow: 0 0 0 4px rgba(8,127,120,.09);
+}
+
+.chat-composer button {
+    border-radius: 11px;
+    background: linear-gradient(135deg, #087f78, #13a69a);
+    min-width: 85px;
+    box-shadow: 0 5px 13px rgba(8,127,120,.18);
+}
+
+.chat-note {
+    background: white;
+    padding: 0 17px 15px;
+}
+
+
+/* =========================================
+   WORKNEFUS AI - WORKSPACE DESIGN
+========================================= */
+
+/* HEADER HALAMAN AGENT */
+#judul {
+    color: #075e59;
+    font-size: 27px;
+    font-weight: 800;
+    letter-spacing: -0.6px;
+    margin-top: 22px;
+}
+
+#deskripsi {
+    color: #718585;
+    font-size: 14px;
+    margin-bottom: 25px;
+}
+
+/* TOMBOL KEMBALI */
+#kembali {
+    border: 1px solid #dce8e6;
+    background: white;
+    color: #087f78;
+    border-radius: 11px;
+    padding: 10px 17px;
+    transition: .25s ease;
+}
+
+#kembali:hover {
+    background: #e5f4f1;
+    transform: translateX(-3px);
+}
+
+/* KARTU CHATBOT */
+#chat-card {
+    border-radius: 18px;
+    border: 1px solid #dce9e7;
+    box-shadow: 0 10px 30px rgba(15, 80, 75, .07);
+    background: white;
+    overflow: hidden;
+}
+
+/* HEADER CHATBOT */
+#chat-card .chat-heading {
+    padding: 21px;
+    background: linear-gradient(115deg, #dff4ef, #edf2ff);
+    border-bottom: 1px solid #dce9e7;
+}
+
+#chat-title {
+    display: block;
+    color: #075e59;
+    font-size: 16px;
+    font-weight: 800;
+    margin-bottom: 6px;
+}
+
+#chat-card .chat-heading p {
+    color: #718585;
+    font-size: 13px;
+}
+
+/* STATUS ONLINE */
+.status-online {
+    background: #e5f8ed;
+    color: #218653;
+    border-radius: 20px;
+    padding: 7px 12px;
+    font-size: 11px;
+    font-weight: 700;
+}
+
+.status-online i {
+    display: inline-block;
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: #20b66b;
+    margin-right: 5px;
+}
+
+/* AREA PERCAKAPAN */
+#chat-messages {
+    background:
+        radial-gradient(circle at 95% 5%,
+            rgba(8,127,120,.10), transparent 30%),
+        radial-gradient(circle at 5% 95%,
+            rgba(104,80,200,.07), transparent 30%),
+        #f6f9fb;
+    padding: 25px;
+}
+
+/* BUBBLE CHAT */
+.chat-bubble {
+    max-width: 82%;
+    padding: 15px 17px;
+    border-radius: 15px;
+    font-size: 13px;
+    line-height: 1.8;
+    box-shadow: 0 4px 13px rgba(20,60,60,.055);
+    animation: chatMasuk .25s ease;
+}
+
+/* PESAN AI */
+.chat-bubble.assistant {
+    background: white;
+    color: #294747;
+    border: 1px solid #e1ece9;
+    border-bottom-left-radius: 4px;
+}
+
+/* PESAN PENGGUNA */
+.chat-bubble.user {
+    background: linear-gradient(135deg, #087f78, #13a69a);
+    color: white;
+    border: none;
+    border-bottom-right-radius: 4px;
+}
+
+/* NAMA PENGIRIM */
+.chat-sender {
+    display: block;
+    color: #087f78;
+    font-weight: 800;
+    margin-bottom: 7px;
+}
+
+/* ANIMASI PESAN */
+@keyframes chatMasuk {
+    from {
+        opacity: 0;
+        transform: translateY(7px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* AREA INPUT CHAT */
+#chat-form {
+    padding: 17px;
+    background: white;
+    border-top: 1px solid #e2ecea;
+    gap: 12px;
+}
+
+#chat-input {
+    border-radius: 12px;
+    background: #f7faf9;
+    border: 1px solid #dce9e7;
+    padding: 13px;
+    transition: .2s ease;
+}
+
+#chat-input:focus {
+    background: white;
+    border-color: #0b9188;
+    box-shadow: 0 0 0 4px rgba(8,127,120,.09);
+    outline: none;
+}
+
+/* TOMBOL KIRIM */
+#chat-send {
+    border-radius: 11px;
+    background: linear-gradient(135deg, #087f78, #13a69a);
+    min-width: 85px;
+    box-shadow: 0 5px 13px rgba(8,127,120,.18);
+    transition: .2s ease;
+}
+
+#chat-send:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 16px rgba(8,127,120,.23);
+}
+
+/* CATATAN KEAMANAN */
+.chat-note {
+    background: white;
+    color: #879795;
+    padding: 0 17px 15px;
+    font-size: 11px;
+}
+
+
+
+/* ===== QUICK PROMPTS CHATBOT ===== */
+
+.quick-prompts {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+    margin: 4px 0 18px 0;
+    max-width: 90%;
+    animation: chatMasuk .3s ease;
+}
+
+.quick-prompts-title {
+    color: #718585;
+    font-size: 11px;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: .8px;
+    margin-bottom: 3px;
+}
+
+.quick-prompt {
+    padding: 11px 15px;
+    border: 1px solid #cfe5e0;
+    border-radius: 12px;
+    background: linear-gradient(120deg, #ffffff, #eff9f6);
+    color: #087f78;
+    font-size: 12px;
+    font-weight: 600;
+    text-align: left;
+    cursor: pointer;
+    transition: all .2s ease;
+}
+
+.quick-prompt:hover {
+    background: #e0f4ef;
+    border-color: #087f78;
+    transform: translateX(4px);
+    box-shadow: 0 4px 12px rgba(8,127,120,.08);
+}
+
+
+
+
+/* =========================================
+   WORKNEFUS - CENTRAL CHAT & RESULT TABS
+========================================= */
+
+/* Area chatbot dan hasil */
+#chat-card {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    min-height: 680px;
+    height: 100%;
+}
+
+/* Navigasi tujuh tab */
+.agent-tabs {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    padding: 13px 15px;
+    overflow-x: auto;
+    white-space: nowrap;
+    background: #ffffff;
+    border-bottom: 1px solid var(--border);
+    scrollbar-width: thin;
+}
+
+.agent-tabs .tab-agent {
+    flex: 0 0 auto;
+    padding: 9px 13px;
+    border: 1px solid transparent;
+    border-radius: 9px;
+    background: #f2f6f5;
+    color: #647875;
+    font-size: 12px;
+    font-weight: 650;
+    transition: .2s ease;
+}
+
+.agent-tabs .tab-agent:hover {
+    background: #e5f4f1;
+    color: var(--primary-dark);
+    transform: none;
+}
+
+.agent-tabs .tab-agent.aktif {
+    background: var(--primary);
+    border-color: var(--primary);
+    color: white;
+    box-shadow: 0 3px 9px rgba(8, 127, 120, .16);
+}
+
+/* Konten masing-masing tab */
+.agent-tab-content {
+    display: none;
+    flex: 1;
+    min-width: 0;
+    min-height: 0;
+    flex-direction: column;
+}
+
+.agent-tab-content.aktif {
+    display: flex;
+}
+
+.agent-tab-content[hidden] {
+    display: none !important;
+}
+
+/* Area percakapan */
+#tab-chat {
+    min-height: 0;
+    flex: 1;
+}
+
+#chat-messages {
+    flex: 1;
+    min-height: 350px;
+    max-height: 520px;
+    overflow-y: auto;
+}
+
+/* Header hasil agent */
+.result-heading {
+    padding: 21px 22px;
+    background: linear-gradient(110deg, #e5f5f2, #f5f7ff);
+    border-bottom: 1px solid var(--border);
+}
+
+.result-heading h3 {
+    color: var(--primary-dark);
+    font-size: 16px;
+    font-weight: 750;
+}
+
+.result-heading p {
+    margin: 5px 0 0;
+    color: var(--muted);
+    font-size: 12px;
+}
+
+/* Isi hasil */
+.result-content {
+    flex: 1;
+    min-height: 350px;
+    max-height: 520px;
+    padding: 22px;
+    overflow-y: auto;
+    background: #fbfdfd;
+    color: var(--text);
+    overflow-wrap: anywhere;
+}
+
+.result-content > p {
+    margin: 0;
+    color: var(--muted);
+    font-size: 13px;
+}
+
+/* Elemen hasil terstruktur */
+.result-content table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 12px 0;
+    font-size: 12px;
+}
+
+.result-content th,
+.result-content td {
+    padding: 10px;
+    border: 1px solid var(--border);
+    text-align: left;
+    vertical-align: top;
+}
+
+.result-content th {
+    background: #edf6f4;
+    color: var(--primary-dark);
+}
+
+.result-content .result-card {
+    padding: 15px;
+    margin-bottom: 13px;
+    border: 1px solid var(--border);
+    border-radius: 11px;
+    background: white;
+}
+
+.result-content .result-card h4 {
+    margin: 0 0 8px;
+    color: var(--primary-dark);
+}
+
+.result-content .result-card p {
+    margin: 5px 0;
+}
+
+/* Responsif */
+@media (max-width: 900px) {
+    #chat-card {
+        min-height: 620px;
+    }
+}
+
+@media (max-width: 600px) {
+    #chat-card {
+        min-height: 600px;
+    }
+
+    .agent-tabs {
+        padding: 10px;
+        gap: 6px;
+    }
+
+    .agent-tabs .tab-agent {
+        padding: 8px 11px;
+        font-size: 11px;
+    }
+
+    .result-heading {
+        padding: 17px;
+    }
+
+    .result-content {
+        padding: 15px;
+    }
+}
+.detail-hasil {
+    margin-top: 12px;
+    padding: 12px;
+    border: 1px solid var(--border);
+    border-radius: 9px;
+    background: #f8fbfb;
+}
+
+.detail-hasil summary {
+    cursor: pointer;
+    color: var(--primary-dark);
+    font-weight: 700;
+}
+
+.detail-hasil pre {
+    max-width: 100%;
+    overflow: auto;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+    font-size: 11px;
+}
+/* ===== Revisi: info agent, chip, penanda tab baru, daftar ===== */
+.info-agent {
+    padding: 14px 16px;
+    margin-bottom: 14px;
+    border: 1px dashed #b9d9d4;
+    border-radius: 11px;
+    background: #f1f9f7;
+}
+.info-agent b { color: var(--primary-dark); font-size: 13px; }
+.info-agent p { margin: 6px 0 10px; font-size: 12.5px; color: var(--text); }
+.chips { display: flex; flex-wrap: wrap; gap: 7px; }
+.chip {
+    padding: 7px 11px;
+    border: 1px solid #cfe3df;
+    border-radius: 999px;
+    background: #fff;
+    color: var(--primary-dark);
+    font-size: 11.5px;
+    cursor: pointer;
+    transition: .2s ease;
+}
+.chip:hover { background: #e0f4ef; border-color: var(--primary); }
+.agent-tabs .tab-agent.baru { position: relative; }
+.agent-tabs .tab-agent.baru::after {
+    content: "";
+    position: absolute;
+    top: 5px;
+    right: 5px;
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: #e8590c;
+}
+.result-content ul,
+.chat-bubble ul,
+#hasil ul { margin: 6px 0 6px 18px; padding: 0; }
+.result-content li,
+.chat-bubble li,
+#hasil li { margin: 3px 0; }
+
+/* =========================================
+   WORKNEFUS - STRUCTURED AGENT DASHBOARD
+========================================= */
+
+.agent-result-wrapper {
+  margin-bottom: 18px;
+}
+
+.result-meta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 10px;
+  padding: 0 2px;
+  color: #718585;
+  font-size: 11px;
+}
+
+.result-meta span:first-child {
+  color: #075e59;
+  font-weight: 800;
+}
+
+.agent-dashboard {
+  display: grid;
+  gap: 16px;
+}
+
+.dashboard-hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 21px;
+  border: 1px solid #dfe9ff;
+  border-radius: 15px;
+  background:
+    radial-gradient(
+      circle at 90% 15%,
+      rgba(91, 75, 196, 0.16),
+      transparent 30%
+    ),
+    linear-gradient(
+      135deg,
+      #f7f5ff,
+      #ffffff
+    );
+}
+
+.dashboard-eyebrow,
+.section-kicker {
+  display: block;
+  margin-bottom: 5px;
+  color: #5b4bc4;
+  font-size: 10px;
+  font-weight: 850;
+  letter-spacing: 0.9px;
+  text-transform: uppercase;
+}
+
+.dashboard-hero h3 {
+  margin: 0;
+  color: #2f2869;
+  font-size: 20px;
+  line-height: 1.4;
+}
+
+.dashboard-hero p {
+  margin: 7px 0 0;
+  color: #6f6b85;
+  font-size: 12px;
+}
+
+.hero-score {
+  min-width: 105px;
+  padding: 15px;
+  border: 1px solid rgba(91, 75, 196, 0.18);
+  border-radius: 13px;
+  background: rgba(255, 255, 255, 0.85);
+  text-align: center;
+}
+
+.hero-score strong {
+  display: block;
+  color: #5b4bc4;
+  font-size: 27px;
+  line-height: 1;
+}
+
+.hero-score span {
+  display: block;
+  margin-top: 6px;
+  color: #78728d;
+  font-size: 10px;
+}
+
+.summary-grid {
+  display: grid;
+  grid-template-columns:
+    repeat(4, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.summary-card {
+  padding: 14px;
+  border: 1px solid #e4e9e9;
+  border-radius: 11px;
+  background: #ffffff;
+}
+
+.summary-card span {
+  display: block;
+  color: #768583;
+  font-size: 10px;
+}
+
+.summary-card strong {
+  display: block;
+  margin-top: 5px;
+  color: #294747;
+  font-size: 22px;
+}
+
+.summary-card.success {
+  background: #f0fbf5;
+  border-color: #cfeada;
+}
+
+.summary-card.success strong {
+  color: #248653;
+}
+
+.summary-card.primary {
+  background: #f4f2ff;
+  border-color: #dcd7ff;
+}
+
+.summary-card.primary strong {
+  color: #5b4bc4;
+}
+
+.summary-card.warning {
+  background: #fff8ed;
+  border-color: #f4dfbb;
+}
+
+.summary-card.warning strong {
+  color: #b96800;
+}
+
+.dashboard-section {
+  padding: 17px;
+  border: 1px solid #e2eaea;
+  border-radius: 13px;
+  background: #ffffff;
+}
+
+.section-title-row {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 15px;
+  margin-bottom: 14px;
+}
+
+.section-title-row h4 {
+  margin: 0;
+  color: #294747;
+  font-size: 14px;
+}
+
+.section-count {
+  padding: 5px 9px;
+  border-radius: 999px;
+  background: #f0edff;
+  color: #5b4bc4;
+  font-size: 10px;
+  font-weight: 750;
+}
+
+.workflow-track {
+  display: grid;
+  grid-template-columns:
+    repeat(6, minmax(100px, 1fr));
+  gap: 7px;
+  overflow-x: auto;
+  padding-bottom: 4px;
+}
+
+.workflow-step {
+  position: relative;
+  min-width: 100px;
+  padding: 10px;
+  border: 1px solid #e0e8e7;
+  border-radius: 10px;
+  background: #f8fbfb;
+}
+
+.workflow-step.completed {
+  border-color: #cbe8dc;
+  background: #effaf5;
+}
+
+.workflow-step.attention {
+  border-color: #f0d7a8;
+  background: #fff8e9;
+}
+
+.workflow-number {
+  display: grid;
+  width: 23px;
+  height: 23px;
+  place-items: center;
+  margin-bottom: 7px;
+  border-radius: 50%;
+  background: #5b4bc4;
+  color: #ffffff;
+  font-size: 10px;
+  font-weight: 800;
+}
+
+.workflow-step.attention .workflow-number {
+  background: #d28200;
+}
+
+.workflow-label {
+  display: block;
+  color: #4e6260;
+  font-size: 10px;
+  line-height: 1.45;
+}
+
+.requirement-grid {
+  display: grid;
+  grid-template-columns:
+    repeat(2, minmax(0, 1fr));
+  gap: 10px;
+  margin-bottom: 13px;
+}
+
+.requirement-item {
+  padding: 12px;
+  border-radius: 10px;
+  background: #f7f9ff;
+}
+
+.requirement-item span {
+  display: block;
+  color: #7b8294;
+  font-size: 10px;
+}
+
+.requirement-item strong {
+  display: block;
+  margin-top: 4px;
+  color: #38415b;
+  font-size: 13px;
+}
+
+.requirement-list {
+  margin-top: 12px;
+}
+
+.requirement-list > span {
+  display: block;
+  margin-bottom: 7px;
+  color: #5c6e6c;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.chip-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.data-chip {
+  display: inline-flex;
+  align-items: center;
+  padding: 5px 8px;
+  border: 1px solid #d8e4e2;
+  border-radius: 999px;
+  background: #f4f8f7;
+  color: #496360;
+  font-size: 10px;
+  font-weight: 650;
+}
+
+.data-chip.required {
+  border-color: #d8d2ff;
+  background: #f2efff;
+  color: #5b4bc4;
+}
+
+.data-chip.matched {
+  border-color: #c8e8d7;
+  background: #effaf4;
+  color: #227a4c;
+}
+
+.data-chip.missing {
+  border-color: #f3d0ca;
+  background: #fff2f0;
+  color: #bb4c3d;
+}
+
+.data-chip.certificate {
+  border-color: #f0dbaf;
+  background: #fff8e9;
+  color: #9c6500;
+}
+
+.empty-inline {
+  color: #8a9896;
+  font-size: 10px;
+  font-style: italic;
+}
+
+.candidate-list {
+  display: grid;
+  gap: 11px;
+}
+
+.candidate-card {
+  overflow: hidden;
+  border: 1px solid #e0e7e6;
+  border-radius: 12px;
+  background: #ffffff;
+  transition: 0.2s ease;
+}
+
+.candidate-card:hover {
+  border-color: #c9c1ff;
+  box-shadow:
+    0 7px 20px rgba(91, 75, 196, 0.08);
+}
+
+.candidate-main-row {
+  display: grid;
+  grid-template-columns:
+    auto minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 11px;
+  padding: 14px 14px 8px;
+}
+
+.rank-badge {
+  display: grid;
+  width: 36px;
+  height: 36px;
+  place-items: center;
+  border-radius: 11px;
+  background: #f0edff;
+  color: #5b4bc4;
+  font-size: 12px;
+  font-weight: 850;
+}
+
+.candidate-identity h4 {
+  margin: 0;
+  color: #294747;
+  font-size: 13px;
+}
+
+.candidate-identity p {
+  margin: 3px 0 0;
+  color: #7b8987;
+  font-size: 10px;
+}
+
+.candidate-score {
+  min-width: 68px;
+  text-align: right;
+}
+
+.candidate-score strong {
+  display: block;
+  color: #5b4bc4;
+  font-size: 20px;
+  line-height: 1;
+}
+
+.candidate-score span {
+  color: #8a8997;
+  font-size: 9px;
+}
+
+.candidate-status-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 7px;
+  padding: 0 14px 10px;
+}
+
+.status-badge {
+  padding: 5px 8px;
+  border-radius: 999px;
+  font-size: 9px;
+  font-weight: 800;
+  text-transform: uppercase;
+}
+
+.status-success {
+  background: #e8f8ef;
+  color: #237b4d;
+}
+
+.status-danger {
+  background: #ffefed;
+  color: #ba4538;
+}
+
+.status-neutral {
+  background: #eef2f2;
+  color: #667876;
+}
+
+.candidate-meta {
+  color: #748381;
+  font-size: 9.5px;
+}
+
+.candidate-meta b {
+  color: #425957;
+}
+
+.candidate-overall-progress {
+  padding: 0 14px 13px;
+}
+
+.score-progress {
+  width: 100%;
+  height: 7px;
+  overflow: hidden;
+  border-radius: 999px;
+  background: #e9eeee;
+}
+
+.score-progress-fill {
+  height: 100%;
+  border-radius: inherit;
+  background: linear-gradient(
+    90deg,
+    #5b4bc4,
+    #8c7de2
+  );
+}
+
+.candidate-details {
+  border-top: 1px solid #e6eceb;
+  background: #fbfcff;
+}
+
+.candidate-details summary {
+  padding: 11px 14px;
+  cursor: pointer;
+  color: #5b4bc4;
+  font-size: 10px;
+  font-weight: 750;
+}
+
+.candidate-detail-content {
+  display: grid;
+  gap: 14px;
+  padding: 3px 14px 15px;
+}
+
+.candidate-subsection h5 {
+  margin: 0 0 8px;
+  color: #405654;
+  font-size: 11px;
+}
+
+.candidate-two-column {
+  display: grid;
+  grid-template-columns:
+    repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.score-breakdown {
+  display: grid;
+  gap: 9px;
+}
+
+.score-breakdown-head {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 4px;
+  color: #556b68;
+  font-size: 10px;
+}
+
+.score-breakdown-head strong {
+  color: #384d4b;
+}
+
+.score-breakdown-item small {
+  display: block;
+  margin-top: 4px;
+  color: #8a9694;
+  font-size: 8.5px;
+}
+
+.evidence-list {
+  margin: 0;
+  padding-left: 17px;
+  color: #526764;
+  font-size: 10px;
+}
+
+.evidence-list li {
+  margin: 5px 0;
+}
+
+.decision-note {
+  margin: 0;
+  padding: 10px;
+  border-left: 3px solid #5b4bc4;
+  border-radius: 7px;
+  background: #f2f0ff;
+  color: #514887;
+  font-size: 10px;
+}
+
+.weight-grid {
+  display: grid;
+  grid-template-columns:
+    repeat(4, minmax(0, 1fr));
+  gap: 8px;
+}
+
+.weight-grid div {
+  padding: 11px;
+  border-radius: 9px;
+  background: #f7f8ff;
+  text-align: center;
+}
+
+.weight-grid span {
+  display: block;
+  color: #777e91;
+  font-size: 9px;
+}
+
+.weight-grid strong {
+  display: block;
+  margin-top: 3px;
+  color: #5b4bc4;
+  font-size: 16px;
+}
+
+.method-note {
+  margin: 12px 0 0;
+  color: #72817f;
+  font-size: 10px;
+  line-height: 1.6;
+}
+
+.handoff-card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  padding: 17px;
+  border: 1px solid #dfe8e6;
+  border-radius: 13px;
+  background: #ffffff;
+}
+
+.handoff-card h4 {
+  margin: 0;
+  color: #334c49;
+  font-size: 13px;
+}
+
+.handoff-card p {
+  margin: 5px 0 0;
+  color: #71817e;
+  font-size: 10px;
+}
+
+.handoff-arrow {
+  padding: 0 5px;
+  color: #5b4bc4;
+}
+
+.handoff-status {
+  flex: 0 0 auto;
+  padding: 6px 9px;
+  border-radius: 999px;
+  font-size: 9px;
+  font-weight: 850;
+  text-transform: uppercase;
+}
+
+.handoff-success {
+  border-color: #c9e8d7;
+  background: #f3fbf7;
+}
+
+.handoff-success .handoff-status {
+  background: #dff5e8;
+  color: #24784c;
+}
+
+.handoff-danger {
+  border-color: #f0cbc5;
+  background: #fff5f3;
+}
+
+.handoff-danger .handoff-status {
+  background: #ffe2de;
+  color: #b33f32;
+}
+
+.handoff-neutral .handoff-status {
+  background: #ebefef;
+  color: #657573;
+}
+
+.empty-dashboard {
+  padding: 18px;
+  border: 1px dashed #d6e0de;
+  border-radius: 10px;
+  color: #879492;
+  font-size: 11px;
+  text-align: center;
+}
+
+@media (max-width: 750px) {
+  .summary-grid {
+    grid-template-columns:
+      repeat(2, minmax(0, 1fr));
+  }
+
+  .weight-grid {
+    grid-template-columns:
+      repeat(2, minmax(0, 1fr));
+  }
+
+  .candidate-two-column {
+    grid-template-columns: 1fr;
+  }
+
+  .dashboard-hero {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .hero-score {
+    width: 100%;
+    text-align: left;
+  }
+}
+
+@media (max-width: 480px) {
+  .requirement-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .candidate-main-row {
+    grid-template-columns:
+      auto minmax(0, 1fr);
+  }
+
+  .candidate-score {
+    grid-column: 1 / -1;
+    padding-left: 47px;
+    text-align: left;
+  }
+
+  .handoff-card {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}
+
+/* FIX: dashboard tidak boleh melebihi lebar panel */
+.agent-tab-content,
+.result-content,
+.agent-result-wrapper {
+  min-width: 0;
+  max-width: 100%;
+}
+
+.result-content {
+  overflow-x: hidden;
+}
+
+.agent-dashboard {
+  grid-template-columns: minmax(0, 1fr);
+  min-width: 0;
+  max-width: 100%;
+}
+
+.dashboard-hero,
+.dashboard-section,
+.handoff-card,
+.candidate-card {
+  min-width: 0;
+  max-width: 100%;
+  box-sizing: border-box;
+}
+
+.candidate-identity,
+.requirement-item,
+.handoff-card > div {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.summary-grid {
+  grid-template-columns: repeat(auto-fit, minmax(110px, 1fr));
+}
+
+.workflow-track {
+  grid-template-columns: repeat(auto-fit, minmax(110px, 1fr));
+  overflow-x: visible;
+}
+
+.weight-grid {
+  grid-template-columns: repeat(auto-fit, minmax(90px, 1fr));
+}
+
+.requirement-grid {
+  grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
+}
+
+/* FIX: dashboard Recruitment tidak boleh melebihi lebar panel */
+.agent-dashboard {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) !important;
+  min-width: 0;
+  max-width: 100%;
+}
+
+.agent-tab-content,
+.result-content,
+.agent-result-wrapper,
+.agent-dashboard > * {
+  min-width: 0;
+  max-width: 100%;
+  box-sizing: border-box;
+}
+
+.result-content {
+  overflow-x: hidden !important;
+}
+
+.summary-grid {
+  grid-template-columns: repeat(auto-fit, minmax(110px, 1fr));
+}
+
+.workflow-track {
+  grid-template-columns: repeat(auto-fit, minmax(110px, 1fr));
+  overflow-x: visible;
+}
+
+.workflow-step {
+  min-width: 0;
+}
+
+.weight-grid {
+  grid-template-columns: repeat(auto-fit, minmax(90px, 1fr));
+}
+
+.requirement-grid {
+  grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
+}
+
+.candidate-identity,
+.requirement-item,
+.handoff-card > div {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+/* =========================================================
+   FIX LEBAR DASHBOARD AGENT
+========================================================= */
+
+.agent-dashboard {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) !important;
+  width: 100%;
+  min-width: 0;
+  max-width: 100%;
+}
+
+.agent-tab-content,
+.result-content,
+.agent-result-wrapper,
+.agent-dashboard > * {
+  min-width: 0;
+  max-width: 100%;
+  box-sizing: border-box;
+}
+
+.result-content {
+  overflow-x: hidden !important;
+}
+
+.dashboard-hero,
+.dashboard-section,
+.handoff-card,
+.candidate-card {
+  width: 100%;
+  min-width: 0;
+  max-width: 100%;
+  box-sizing: border-box;
+}
+
+.summary-grid {
+  grid-template-columns: repeat(auto-fit, minmax(105px, 1fr));
+}
+
+.workflow-track {
+  grid-template-columns: repeat(auto-fit, minmax(105px, 1fr));
+  overflow-x: visible;
+}
+
+.workflow-step {
+  min-width: 0;
+}
+
+.weight-grid {
+  grid-template-columns: repeat(auto-fit, minmax(90px, 1fr));
+}
+
+.requirement-grid {
+  grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
+}
+
+.candidate-main-row {
+  min-width: 0;
+}
+
+.candidate-identity,
+.requirement-item,
+.handoff-card > div {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.section-title-row {
+  min-width: 0;
+}
+
+.section-count,
+.handoff-status {
+  flex-shrink: 0;
+}
+
+@media (max-width: 600px) {
+  .summary-grid,
+  .workflow-track,
+  .weight-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+
+/* =========================================================
+   WORKNEFUS - DASHBOARD SCHEDULING & ASSESSMENT
+   Tempel di PALING BAWAH style.css
+   (setelah CSS dashboard Recruitment dan CSS fix lebar)
+========================================================= */
+
+/* ---------- Umum ---------- */
+
+.workflow-step.waiting {
+  border-style: dashed;
+  background: #f6f8f8;
+  opacity: 0.7;
+}
+
+.workflow-step.waiting .workflow-number {
+  background: #a9b6b4;
+}
+
+.hero-status strong {
+  font-size: 15px;
+  line-height: 1.3;
+}
+
+.sub-heading {
+  margin: 14px 0 6px;
+  color: #405654;
+  font-size: 11px;
+}
+
+.dashboard-section .chip-list + .evidence-list,
+.dashboard-section .chip-list + .training-list,
+.dashboard-section .gap-chips {
+  margin-top: 10px;
+  margin-bottom: 12px;
+}
+
+
+/* ---------- Scheduling ---------- */
+
+.slot-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
+  gap: 10px;
+  margin-bottom: 13px;
+}
+
+.slot-item {
+  min-width: 0;
+  padding: 12px;
+  border-radius: 10px;
+  background: #fff8ee;
+  border: 1px solid #f3e2c4;
+}
+
+.slot-item span {
+  display: block;
+  color: #9a7a43;
+  font-size: 10px;
+}
+
+.slot-item strong {
+  display: block;
+  margin-top: 4px;
+  color: #6b4a10;
+  font-size: 12px;
+  line-height: 1.4;
+  overflow-wrap: anywhere;
+}
+
+.conflict-section {
+  border-color: #f2cdc7;
+  background: #fffafa;
+}
+
+.conflict-list {
+  display: grid;
+  gap: 8px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.conflict-list li {
+  padding: 10px 12px;
+  border-left: 3px solid #c8493b;
+  border-radius: 8px;
+  background: #fff0ee;
+  color: #8f3328;
+  font-size: 11px;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+
+.alt-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(135px, 1fr));
+  gap: 10px;
+}
+
+.alt-card {
+  display: grid;
+  gap: 4px;
+  min-width: 0;
+  padding: 13px;
+  border: 1px solid #cfeadb;
+  border-radius: 11px;
+  background: #f1fbf6;
+}
+
+.alt-rank {
+  color: #2a7f52;
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: 0.6px;
+  text-transform: uppercase;
+}
+
+.alt-card strong {
+  color: #254c3a;
+  font-size: 12px;
+}
+
+.alt-card em {
+  color: #1f6b46;
+  font-size: 15px;
+  font-style: normal;
+  font-weight: 800;
+}
+
+.alt-card small {
+  color: #6f8c7e;
+  font-size: 9px;
+}
+
+
+/* ---------- Assessment ---------- */
+
+.competency-list {
+  display: grid;
+  gap: 15px;
+}
+
+.competency-row {
+  min-width: 0;
+}
+
+.competency-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 6px;
+  color: #3f5654;
+  font-size: 11px;
+}
+
+.competency-head span {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.competency-head strong {
+  flex-shrink: 0;
+  font-size: 14px;
+}
+
+.competency-head strong.ok {
+  color: #248653;
+}
+
+.competency-head strong.low {
+  color: #c0453a;
+}
+
+.competency-track {
+  position: relative;
+  height: 10px;
+  border-radius: 999px;
+  background: #e8eeee;
+}
+
+.competency-fill {
+  height: 100%;
+  border-radius: inherit;
+}
+
+.competency-fill.ok {
+  background: linear-gradient(90deg, #2f9e66, #5cc48f);
+}
+
+.competency-fill.low {
+  background: linear-gradient(90deg, #d4574a, #ec8a7e);
+}
+
+.competency-threshold {
+  position: absolute;
+  top: -4px;
+  bottom: -4px;
+  width: 2px;
+  margin-left: -1px;
+  border-radius: 2px;
+  background: #e08a00;
+}
+
+.competency-row small {
+  display: block;
+  margin-top: 6px;
+  color: #82918f;
+  font-size: 9.5px;
+}
+
+.training-list {
+  display: grid;
+  gap: 11px;
+}
+
+.training-card {
+  min-width: 0;
+  padding: 14px;
+  border: 1px solid #dfe3f5;
+  border-radius: 12px;
+  background: #fbfbff;
+}
+
+.training-head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 7px;
+}
+
+.training-head h5 {
+  margin: 0;
+  min-width: 0;
+  color: #2f2869;
+  font-size: 12.5px;
+  overflow-wrap: anywhere;
+}
+
+.training-head .data-chip {
+  flex-shrink: 0;
+}
+
+.training-card > p {
+  margin: 0 0 9px;
+  color: #53625f;
+  font-size: 11px;
+  line-height: 1.6;
+}
+
+.training-why {
+  margin-bottom: 9px;
+  padding: 9px 11px;
+  border-left: 3px solid #5b4bc4;
+  border-radius: 7px;
+  background: #f1efff;
+  color: #4d4580;
+  font-size: 10.5px;
+  line-height: 1.5;
+}
+
+.training-steps {
+  margin: 0;
+  padding-left: 18px;
+  color: #56655f;
+  font-size: 10.5px;
+  line-height: 1.6;
+}
+
+.training-steps li {
+  margin: 4px 0;
+}
+
+.training-ref {
+  display: block;
+  margin-top: 9px;
+  color: #8b97b0;
+  font-size: 9px;
+}
+
+.question-list {
+  display: grid;
+  gap: 8px;
+}
+
+.question-item {
+  overflow: hidden;
+  border: 1px solid #e1e8e7;
+  border-radius: 10px;
+  background: #ffffff;
+}
+
+.question-item summary {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  padding: 10px 12px;
+  cursor: pointer;
+  font-size: 11px;
+}
+
+.question-title {
+  flex: 1;
+  min-width: 0;
+  color: #35504d;
+  font-weight: 650;
+  overflow-wrap: anywhere;
+}
+
+.question-score {
+  flex-shrink: 0;
+  color: #7b8a88;
+  font-size: 10px;
+}
+
+.question-body {
+  padding: 2px 13px 13px;
+  border-top: 1px solid #edf1f0;
+  background: #fbfcfc;
+}
+
+.question-body p {
+  margin: 10px 0 8px;
+  color: #4d5f5c;
+  font-size: 11px;
+  line-height: 1.6;
+}
+
+.question-answers {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin-bottom: 6px;
+  color: #6b7c79;
+  font-size: 10.5px;
+}
+
+.question-answers b {
+  color: #2f4744;
+}
+
+.question-body small {
+  color: #8b9896;
+  font-size: 9.5px;
+}
+
+/* =========================================================
+   WORKNEFUS - DASHBOARD SCHEDULING & ASSESSMENT
+   Tempel di PALING BAWAH style.css
+   (setelah CSS dashboard Recruitment dan CSS fix lebar)
+========================================================= */
+
+/* ---------- Umum ---------- */
+
+.workflow-step.waiting {
+  border-style: dashed;
+  background: #f6f8f8;
+  opacity: 0.7;
+}
+
+.workflow-step.waiting .workflow-number {
+  background: #a9b6b4;
+}
+
+.hero-status strong {
+  font-size: 15px;
+  line-height: 1.3;
+}
+
+.sub-heading {
+  margin: 14px 0 6px;
+  color: #405654;
+  font-size: 11px;
+}
+
+.dashboard-section .chip-list + .evidence-list,
+.dashboard-section .chip-list + .training-list,
+.dashboard-section .gap-chips {
+  margin-top: 10px;
+  margin-bottom: 12px;
+}
+
+
+/* ---------- Scheduling ---------- */
+
+.slot-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
+  gap: 10px;
+  margin-bottom: 13px;
+}
+
+.slot-item {
+  min-width: 0;
+  padding: 12px;
+  border-radius: 10px;
+  background: #fff8ee;
+  border: 1px solid #f3e2c4;
+}
+
+.slot-item span {
+  display: block;
+  color: #9a7a43;
+  font-size: 10px;
+}
+
+.slot-item strong {
+  display: block;
+  margin-top: 4px;
+  color: #6b4a10;
+  font-size: 12px;
+  line-height: 1.4;
+  overflow-wrap: anywhere;
+}
+
+.conflict-section {
+  border-color: #f2cdc7;
+  background: #fffafa;
+}
+
+.conflict-list {
+  display: grid;
+  gap: 8px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.conflict-list li {
+  padding: 10px 12px;
+  border-left: 3px solid #c8493b;
+  border-radius: 8px;
+  background: #fff0ee;
+  color: #8f3328;
+  font-size: 11px;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+
+.alt-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(135px, 1fr));
+  gap: 10px;
+}
+
+.alt-card {
+  display: grid;
+  gap: 4px;
+  min-width: 0;
+  padding: 13px;
+  border: 1px solid #cfeadb;
+  border-radius: 11px;
+  background: #f1fbf6;
+}
+
+.alt-rank {
+  color: #2a7f52;
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: 0.6px;
+  text-transform: uppercase;
+}
+
+.alt-card strong {
+  color: #254c3a;
+  font-size: 12px;
+}
+
+.alt-card em {
+  color: #1f6b46;
+  font-size: 15px;
+  font-style: normal;
+  font-weight: 800;
+}
+
+.alt-card small {
+  color: #6f8c7e;
+  font-size: 9px;
+}
+
+
+/* ---------- Assessment ---------- */
+
+.competency-list {
+  display: grid;
+  gap: 15px;
+}
+
+.competency-row {
+  min-width: 0;
+}
+
+.competency-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 6px;
+  color: #3f5654;
+  font-size: 11px;
+}
+
+.competency-head span {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.competency-head strong {
+  flex-shrink: 0;
+  font-size: 14px;
+}
+
+.competency-head strong.ok {
+  color: #248653;
+}
+
+.competency-head strong.low {
+  color: #c0453a;
+}
+
+.competency-track {
+  position: relative;
+  height: 10px;
+  border-radius: 999px;
+  background: #e8eeee;
+}
+
+.competency-fill {
+  height: 100%;
+  border-radius: inherit;
+}
+
+.competency-fill.ok {
+  background: linear-gradient(90deg, #2f9e66, #5cc48f);
+}
+
+.competency-fill.low {
+  background: linear-gradient(90deg, #d4574a, #ec8a7e);
+}
+
+.competency-threshold {
+  position: absolute;
+  top: -4px;
+  bottom: -4px;
+  width: 2px;
+  margin-left: -1px;
+  border-radius: 2px;
+  background: #e08a00;
+}
+
+.competency-row small {
+  display: block;
+  margin-top: 6px;
+  color: #82918f;
+  font-size: 9.5px;
+}
+
+.training-list {
+  display: grid;
+  gap: 11px;
+}
+
+.training-card {
+  min-width: 0;
+  padding: 14px;
+  border: 1px solid #dfe3f5;
+  border-radius: 12px;
+  background: #fbfbff;
+}
+
+.training-head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 7px;
+}
+
+.training-head h5 {
+  margin: 0;
+  min-width: 0;
+  color: #2f2869;
+  font-size: 12.5px;
+  overflow-wrap: anywhere;
+}
+
+.training-head .data-chip {
+  flex-shrink: 0;
+}
+
+.training-card > p {
+  margin: 0 0 9px;
+  color: #53625f;
+  font-size: 11px;
+  line-height: 1.6;
+}
+
+.training-why {
+  margin-bottom: 9px;
+  padding: 9px 11px;
+  border-left: 3px solid #5b4bc4;
+  border-radius: 7px;
+  background: #f1efff;
+  color: #4d4580;
+  font-size: 10.5px;
+  line-height: 1.5;
+}
+
+.training-steps {
+  margin: 0;
+  padding-left: 18px;
+  color: #56655f;
+  font-size: 10.5px;
+  line-height: 1.6;
+}
+
+.training-steps li {
+  margin: 4px 0;
+}
+
+.training-ref {
+  display: block;
+  margin-top: 9px;
+  color: #8b97b0;
+  font-size: 9px;
+}
+
+.question-list {
+  display: grid;
+  gap: 8px;
+}
+
+.question-item {
+  overflow: hidden;
+  border: 1px solid #e1e8e7;
+  border-radius: 10px;
+  background: #ffffff;
+}
+
+.question-item summary {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  padding: 10px 12px;
+  cursor: pointer;
+  font-size: 11px;
+}
+
+.question-title {
+  flex: 1;
+  min-width: 0;
+  color: #35504d;
+  font-weight: 650;
+  overflow-wrap: anywhere;
+}
+
+.question-score {
+  flex-shrink: 0;
+  color: #7b8a88;
+  font-size: 10px;
+}
+
+.question-body {
+  padding: 2px 13px 13px;
+  border-top: 1px solid #edf1f0;
+  background: #fbfcfc;
+}
+
+.question-body p {
+  margin: 10px 0 8px;
+  color: #4d5f5c;
+  font-size: 11px;
+  line-height: 1.6;
+}
+
+.question-answers {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin-bottom: 6px;
+  color: #6b7c79;
+  font-size: 10.5px;
+}
+
+.question-answers b {
+  color: #2f4744;
+}
+
+.question-body small {
+  color: #8b9896;
+  font-size: 9.5px;
+}
+
+
+/* ---------- Konsep kunci pada kartu pelatihan ---------- */
+
+.training-concept {
+  margin-bottom: 9px;
+  color: #5b6a67;
+  font-size: 10.5px;
+  line-height: 1.55;
+}
+
+.training-concept b {
+  color: #3f5654;
+}
+/* =========================================================
+   WORKNEFUS - DASHBOARD WORKFORCE & PAYROLL
+   Tempel di PALING BAWAH style.css
+   (setelah CSS Recruitment, fix lebar, dan v2)
+========================================================= */
+
+/* ---------- Hero nominal ---------- */
+
+.hero-money {
+  min-width: 150px;
+}
+
+.hero-money strong {
+  font-size: 19px;
+  line-height: 1.2;
+  white-space: nowrap;
+}
+
+
+/* ---------- Badge sumber data ---------- */
+
+.source-badge {
+  display: inline-flex;
+  flex-shrink: 0;
+  align-items: center;
+  padding: 4px 9px;
+  border-radius: 999px;
+  font-size: 9px;
+  font-weight: 850;
+  letter-spacing: 0.4px;
+  text-transform: uppercase;
+}
+
+.source-sim {
+  border: 1px solid #f0cf9a;
+  background: #fff3df;
+  color: #a35f00;
+}
+
+.source-real {
+  border: 1px solid #c4e6d3;
+  background: #e8f8ef;
+  color: #237b4d;
+}
+
+.source-mix {
+  border: 1px solid #d8d2ff;
+  background: #f0edff;
+  color: #5b4bc4;
+}
+
+.source-none {
+  border: 1px solid #dbe2e1;
+  background: #eef2f2;
+  color: #667876;
+}
+
+
+/* ---------- Banner data simulasi ---------- */
+
+.sim-banner {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 14px;
+  min-width: 0;
+  padding: 14px 16px;
+  border: 1px solid #f0d6a5;
+  border-left: 4px solid #e08a00;
+  border-radius: 12px;
+  background: #fff8ea;
+}
+
+.sim-banner > div {
+  min-width: 0;
+}
+
+.sim-banner strong {
+  display: block;
+  color: #8a5200;
+  font-size: 12px;
+}
+
+.sim-banner p {
+  margin: 5px 0 0;
+  color: #8f6a2c;
+  font-size: 10.5px;
+  line-height: 1.6;
+  overflow-wrap: anywhere;
+}
+
+
+/* ---------- Rincian gaji ---------- */
+
+.salary-list {
+  display: grid;
+  gap: 8px;
+}
+
+.salary-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  min-width: 0;
+  padding: 12px 14px;
+  border-radius: 10px;
+  background: #f7f9f9;
+}
+
+.salary-row > div {
+  min-width: 0;
+}
+
+.salary-row span {
+  display: block;
+  color: #3f5654;
+  font-size: 11.5px;
+  font-weight: 700;
+}
+
+.salary-row small {
+  display: block;
+  margin-top: 3px;
+  color: #849290;
+  font-size: 9.5px;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+
+.salary-row strong {
+  flex-shrink: 0;
+  font-size: 13px;
+  white-space: nowrap;
+}
+
+.salary-row.muted {
+  border: 1px dashed #d9e2e1;
+  background: #fbfcfc;
+}
+
+.salary-row.muted strong {
+  color: #6f7f7d;
+}
+
+.salary-row.plus {
+  background: #f1fbf6;
+}
+
+.salary-row.plus strong {
+  color: #237b4d;
+}
+
+.salary-row.minus {
+  background: #fff4f2;
+}
+
+.salary-row.minus strong {
+  color: #bb4437;
+}
+
+.salary-row.total {
+  margin-top: 4px;
+  border: 1px solid #d9d3ff;
+  background: #f3f0ff;
+}
+
+.salary-row.total span {
+  color: #3d3480;
+  font-size: 12.5px;
+}
+
+.salary-row.total strong {
+  color: #5b4bc4;
+  font-size: 17px;
+}
+
+
+/* ---------- Kalender kehadiran ---------- */
+
+.att-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(34px, 1fr));
+  gap: 6px;
+}
+
+.att-cell {
+  display: grid;
+  height: 34px;
+  place-items: center;
+  border: 1.5px solid transparent;
+  border-radius: 8px;
+  font-size: 10px;
+  font-weight: 750;
+  cursor: default;
+}
+
+.att-cell.hadir {
+  background: #e3f6ec;
+  color: #1f7448;
+}
+
+.att-cell.absen {
+  background: #ffe6e2;
+  color: #b6402f;
+}
+
+.att-cell.sim {
+  border-style: dashed;
+  border-color: rgba(224, 138, 0, 0.75);
+}
+
+.att-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin-top: 12px;
+  color: #758482;
+  font-size: 9.5px;
+}
+
+.att-legend span {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.att-dot {
+  display: inline-block;
+  width: 12px;
+  height: 12px;
+  border: 1.5px solid transparent;
+  border-radius: 4px;
+}
+
+.att-dot.hadir {
+  background: #e3f6ec;
+}
+
+.att-dot.absen {
+  background: #ffe6e2;
+}
+
+.att-dot.sim {
+  border-style: dashed;
+  border-color: rgba(224, 138, 0, 0.75);
+  background: #ffffff;
+}
+
+
+/* ---------- Rekap per karyawan ---------- */
+
+.payroll-list {
+  display: grid;
+  gap: 10px;
+}
+
+.payroll-row {
+  min-width: 0;
+  padding: 13px 14px;
+  border: 1px solid #e1e8e7;
+  border-radius: 12px;
+  background: #ffffff;
+}
+
+.payroll-row-head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 9px;
+}
+
+.payroll-who {
+  min-width: 0;
+}
+
+.payroll-who h5 {
+  margin: 0;
+  color: #294747;
+  font-size: 12.5px;
+  overflow-wrap: anywhere;
+}
+
+.payroll-who p {
+  margin: 3px 0 0;
+  color: #7b8987;
+  font-size: 10px;
+}
+
+.payroll-money {
+  display: grid;
+  flex-shrink: 0;
+  justify-items: end;
+  gap: 5px;
+}
+
+.payroll-money strong {
+  color: #5b4bc4;
+  font-size: 14px;
+}
+
+.payroll-stats {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 14px;
+  margin-bottom: 10px;
+  color: #758482;
+  font-size: 10px;
+}
+
+.payroll-stats b {
+  color: #35504d;
+}
+
+@media (max-width: 600px) {
+  .sim-banner,
+  .payroll-row-head {
+    flex-direction: column;
+  }
+
+  .payroll-money {
+    justify-items: start;
+  }
+}
+
+/* =========================================================
+   WORKNEFUS - DASHBOARD WORKFORCE & PAYROLL
+   Tempel di PALING BAWAH style.css
+   (setelah CSS Recruitment, fix lebar, dan v2)
+========================================================= */
+
+/* ---------- Hero nominal ---------- */
+
+.hero-money {
+  min-width: 150px;
+}
+
+.hero-money strong {
+  font-size: 19px;
+  line-height: 1.2;
+  white-space: nowrap;
+}
+
+
+/* ---------- Badge sumber data ---------- */
+
+.source-badge {
+  display: inline-flex;
+  flex-shrink: 0;
+  align-items: center;
+  padding: 4px 9px;
+  border-radius: 999px;
+  font-size: 9px;
+  font-weight: 850;
+  letter-spacing: 0.4px;
+  text-transform: uppercase;
+}
+
+.source-sim {
+  border: 1px solid #f0cf9a;
+  background: #fff3df;
+  color: #a35f00;
+}
+
+.source-real {
+  border: 1px solid #c4e6d3;
+  background: #e8f8ef;
+  color: #237b4d;
+}
+
+.source-mix {
+  border: 1px solid #d8d2ff;
+  background: #f0edff;
+  color: #5b4bc4;
+}
+
+.source-none {
+  border: 1px solid #dbe2e1;
+  background: #eef2f2;
+  color: #667876;
+}
+
+
+/* ---------- Banner data simulasi ---------- */
+
+.sim-banner {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 14px;
+  min-width: 0;
+  padding: 14px 16px;
+  border: 1px solid #f0d6a5;
+  border-left: 4px solid #e08a00;
+  border-radius: 12px;
+  background: #fff8ea;
+}
+
+.sim-banner > div {
+  min-width: 0;
+}
+
+.sim-banner strong {
+  display: block;
+  color: #8a5200;
+  font-size: 12px;
+}
+
+.sim-banner p {
+  margin: 5px 0 0;
+  color: #8f6a2c;
+  font-size: 10.5px;
+  line-height: 1.6;
+  overflow-wrap: anywhere;
+}
+
+
+/* ---------- Rincian gaji ---------- */
+
+.salary-list {
+  display: grid;
+  gap: 8px;
+}
+
+.salary-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  min-width: 0;
+  padding: 12px 14px;
+  border-radius: 10px;
+  background: #f7f9f9;
+}
+
+.salary-row > div {
+  min-width: 0;
+}
+
+.salary-row span {
+  display: block;
+  color: #3f5654;
+  font-size: 11.5px;
+  font-weight: 700;
+}
+
+.salary-row small {
+  display: block;
+  margin-top: 3px;
+  color: #849290;
+  font-size: 9.5px;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+
+.salary-row strong {
+  flex-shrink: 0;
+  font-size: 13px;
+  white-space: nowrap;
+}
+
+.salary-row.muted {
+  border: 1px dashed #d9e2e1;
+  background: #fbfcfc;
+}
+
+.salary-row.muted strong {
+  color: #6f7f7d;
+}
+
+.salary-row.plus {
+  background: #f1fbf6;
+}
+
+.salary-row.plus strong {
+  color: #237b4d;
+}
+
+.salary-row.minus {
+  background: #fff4f2;
+}
+
+.salary-row.minus strong {
+  color: #bb4437;
+}
+
+.salary-row.total {
+  margin-top: 4px;
+  border: 1px solid #d9d3ff;
+  background: #f3f0ff;
+}
+
+.salary-row.total span {
+  color: #3d3480;
+  font-size: 12.5px;
+}
+
+.salary-row.total strong {
+  color: #5b4bc4;
+  font-size: 17px;
+}
+
+
+/* ---------- Kalender kehadiran ---------- */
+
+.att-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(34px, 1fr));
+  gap: 6px;
+}
+
+.att-cell {
+  display: grid;
+  height: 34px;
+  place-items: center;
+  border: 1.5px solid transparent;
+  border-radius: 8px;
+  font-size: 10px;
+  font-weight: 750;
+  cursor: default;
+}
+
+.att-cell.hadir {
+  background: #e3f6ec;
+  color: #1f7448;
+}
+
+.att-cell.absen {
+  background: #ffe6e2;
+  color: #b6402f;
+}
+
+.att-cell.sim {
+  border-style: dashed;
+  border-color: rgba(224, 138, 0, 0.75);
+}
+
+.att-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin-top: 12px;
+  color: #758482;
+  font-size: 9.5px;
+}
+
+.att-legend span {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.att-dot {
+  display: inline-block;
+  width: 12px;
+  height: 12px;
+  border: 1.5px solid transparent;
+  border-radius: 4px;
+}
+
+.att-dot.hadir {
+  background: #e3f6ec;
+}
+
+.att-dot.absen {
+  background: #ffe6e2;
+}
+
+.att-dot.sim {
+  border-style: dashed;
+  border-color: rgba(224, 138, 0, 0.75);
+  background: #ffffff;
+}
+
+
+/* ---------- Rekap per karyawan ---------- */
+
+.payroll-list {
+  display: grid;
+  gap: 10px;
+}
+
+.payroll-row {
+  min-width: 0;
+  padding: 13px 14px;
+  border: 1px solid #e1e8e7;
+  border-radius: 12px;
+  background: #ffffff;
+}
+
+.payroll-row-head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 9px;
+}
+
+.payroll-who {
+  min-width: 0;
+}
+
+.payroll-who h5 {
+  margin: 0;
+  color: #294747;
+  font-size: 12.5px;
+  overflow-wrap: anywhere;
+}
+
+.payroll-who p {
+  margin: 3px 0 0;
+  color: #7b8987;
+  font-size: 10px;
+}
+
+.payroll-money {
+  display: grid;
+  flex-shrink: 0;
+  justify-items: end;
+  gap: 5px;
+}
+
+.payroll-money strong {
+  color: #5b4bc4;
+  font-size: 14px;
+}
+
+.payroll-stats {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 14px;
+  margin-bottom: 10px;
+  color: #758482;
+  font-size: 10px;
+}
+
+.payroll-stats b {
+  color: #35504d;
+}
+
+@media (max-width: 600px) {
+  .sim-banner,
+  .payroll-row-head {
+    flex-direction: column;
+  }
+
+  .payroll-money {
+    justify-items: start;
+  }
+}
+
+/* =========================================================
+   WORKNEFUS - KARTU ANALISIS AI AGENT (WORKFORCE & PAYROLL)
+   Tempel di PALING BAWAH style.css.
+   Berdiri sendiri: tidak bergantung pada blok CSS sebelumnya.
+========================================================= */
+
+.pa-card {
+  min-width: 0;
+  padding: 20px 22px;
+  border: 1px solid #dcd7fb;
+  border-left: 6px solid #5b4bc4;
+  border-radius: 15px;
+  background: linear-gradient(135deg, #f8f6ff, #ffffff 70%);
+}
+
+.pa-card.pa-baik {
+  border-color: #cdeadb;
+  border-left-color: #2f9e66;
+  background: linear-gradient(135deg, #f1fbf6, #ffffff 70%);
+}
+
+.pa-card.pa-cukup {
+  border-color: #f2dfb8;
+  border-left-color: #e0a030;
+  background: linear-gradient(135deg, #fff9ec, #ffffff 70%);
+}
+
+.pa-card.pa-perlu {
+  border-color: #f3cdc7;
+  border-left-color: #cf4a3d;
+  background: linear-gradient(135deg, #fff4f2, #ffffff 70%);
+}
+
+.pa-eyebrow {
+  display: block;
+  margin-bottom: 10px;
+  color: #5b4bc4;
+  font-size: 10px;
+  font-weight: 850;
+  letter-spacing: 0.9px;
+  text-transform: uppercase;
+}
+
+.pa-headline {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+}
+
+.pa-headline > div {
+  flex: 1;
+  min-width: 0;
+}
+
+.pa-headline h3 {
+  margin: 0;
+  font-size: 18px;
+  line-height: 1.3;
+  overflow-wrap: anywhere;
+}
+
+.pa-headline p {
+  margin: 5px 0 0;
+  color: #6b6784;
+  font-size: 11.5px;
+  line-height: 1.6;
+}
+
+.pa-baik .pa-headline h3 { color: #1f6b46; }
+.pa-cukup .pa-headline h3 { color: #8a5c0a; }
+.pa-perlu .pa-headline h3 { color: #a8362a; }
+
+.pa-icon {
+  display: grid;
+  flex-shrink: 0;
+  width: 40px;
+  height: 40px;
+  place-items: center;
+  border-radius: 12px;
+  background: #5b4bc4;
+  color: #ffffff;
+  font-size: 18px;
+  font-weight: 900;
+}
+
+.pa-baik .pa-icon { background: #2f9e66; }
+.pa-cukup .pa-icon { background: #e0a030; }
+.pa-perlu .pa-icon { background: #cf4a3d; }
+
+.pa-status {
+  flex-shrink: 0;
+  padding: 5px 10px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.8);
+  border: 1px solid rgba(91, 75, 196, 0.18);
+  color: #4d4580;
+  font-size: 9.5px;
+  font-weight: 850;
+  text-transform: uppercase;
+}
+
+
+/* ---------- Batang target vs estimasi ---------- */
+
+.pa-bars {
+  display: grid;
+  gap: 12px;
+  margin-top: 18px;
+  padding: 14px 16px;
+  border-radius: 11px;
+  background: rgba(255, 255, 255, 0.85);
+  border: 1px solid rgba(91, 75, 196, 0.12);
+}
+
+.pa-bar-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 6px;
+  color: #4d5f5c;
+  font-size: 11px;
+}
+
+.pa-bar-head strong {
+  flex-shrink: 0;
+  color: #2f2869;
+  font-size: 13px;
+}
+
+.pa-bar-track {
+  height: 11px;
+  overflow: hidden;
+  border-radius: 999px;
+  background: #e8eeee;
+}
+
+.pa-bar-fill {
+  height: 100%;
+  border-radius: inherit;
+}
+
+.pa-bar-fill.target { background: linear-gradient(90deg, #7a6fd6, #a79ee8); }
+.pa-bar-fill.ok { background: linear-gradient(90deg, #2f9e66, #5cc48f); }
+.pa-bar-fill.gap { background: linear-gradient(90deg, #d4574a, #ec8a7e); }
+
+
+/* ---------- Mengapa ---------- */
+
+.pa-why {
+  margin-top: 14px;
+  padding: 14px 16px;
+  border-radius: 11px;
+  background: rgba(255, 255, 255, 0.85);
+  border: 1px solid rgba(91, 75, 196, 0.12);
+}
+
+.pa-why h5,
+.pa-llm h5 {
+  margin: 0 0 10px;
+  color: #405654;
+  font-size: 11px;
+}
+
+.pa-facts {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(105px, 1fr));
+  gap: 8px;
+}
+
+.pa-facts > div {
+  min-width: 0;
+  padding: 10px 12px;
+  border-radius: 9px;
+  background: #f6f8f8;
+}
+
+.pa-facts span {
+  display: block;
+  color: #7b8987;
+  font-size: 9.5px;
+}
+
+.pa-facts strong {
+  display: block;
+  margin-top: 3px;
+  color: #35504d;
+  font-size: 14px;
+  overflow-wrap: anywhere;
+}
+
+.pa-facts strong.plus { color: #248653; }
+.pa-facts strong.minus { color: #c0453a; }
+
+.pa-facts small {
+  display: block;
+  margin-top: 2px;
+  color: #93a09e;
+  font-size: 9px;
+}
+
+.pa-diagnosa {
+  margin: 12px 0 0;
+  color: #44514f;
+  font-size: 11.5px;
+  line-height: 1.7;
+  overflow-wrap: anywhere;
+}
+
+
+/* ---------- Jalur pemulihan ---------- */
+
+.pa-sub {
+  margin: 16px 0 8px;
+  color: #405654;
+  font-size: 11px;
+}
+
+.pa-paths {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 10px;
+}
+
+.pa-path {
+  min-width: 0;
+  padding: 14px;
+  border: 1px solid #ddd9f7;
+  border-radius: 11px;
+  background: #ffffff;
+}
+
+.pa-path-tag {
+  display: inline-block;
+  padding: 3px 8px;
+  border-radius: 999px;
+  background: #f0edff;
+  color: #5b4bc4;
+  font-size: 9px;
+  font-weight: 850;
+  text-transform: uppercase;
+}
+
+.pa-path h5 {
+  margin: 8px 0 4px;
+  color: #2f2869;
+  font-size: 12px;
+}
+
+.pa-path-value {
+  display: block;
+  color: #5b4bc4;
+  font-size: 20px;
+  line-height: 1.2;
+}
+
+.pa-path-value.muted {
+  color: #9aa6a4;
+  font-size: 15px;
+}
+
+.pa-path p {
+  margin: 6px 0 8px;
+  color: #6a7977;
+  font-size: 10.5px;
+  line-height: 1.6;
+}
+
+.pa-path small {
+  display: block;
+  margin-top: 8px;
+  color: #93a09e;
+  font-size: 9px;
+  line-height: 1.5;
+}
+
+.pa-chip {
+  display: inline-block;
+  padding: 4px 9px;
+  border-radius: 999px;
+  font-size: 9px;
+  font-weight: 800;
+}
+
+.pa-chip.ok {
+  background: #e3f6ec;
+  color: #1f7448;
+}
+
+.pa-chip.bad {
+  background: #ffe6e2;
+  color: #b6402f;
+}
+
+
+/* ---------- Langkah ---------- */
+
+.pa-steps {
+  display: grid;
+  gap: 9px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  counter-reset: pa-urut;
+}
+
+.pa-steps li {
+  position: relative;
+  min-width: 0;
+  padding: 11px 14px 11px 46px;
+  border-radius: 10px;
+  background: #f3f1ff;
+  color: #453d80;
+  font-size: 11.5px;
+  line-height: 1.65;
+  overflow-wrap: anywhere;
+  counter-increment: pa-urut;
+}
+
+.pa-steps li::before {
+  content: counter(pa-urut);
+  position: absolute;
+  top: 10px;
+  left: 12px;
+  display: grid;
+  width: 23px;
+  height: 23px;
+  place-items: center;
+  border-radius: 50%;
+  background: #5b4bc4;
+  color: #ffffff;
+  font-size: 10px;
+  font-weight: 850;
+}
+
+.pa-llm {
+  margin-top: 14px;
+  padding: 14px 16px;
+  border-radius: 11px;
+  background: #ffffff;
+  border: 1px solid #d8d2ff;
+}
+
+.pa-llm p {
+  margin: 0;
+  color: #44514f;
+  font-size: 11.5px;
+  line-height: 1.75;
+  overflow-wrap: anywhere;
+}
+
+
+/* ---------- Sumber isi ---------- */
+
+.pa-source {
+  display: grid;
+  gap: 8px;
+  margin-top: 14px;
+  padding: 12px 14px;
+  border: 1px dashed #d4cff0;
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.6);
+}
+
+.pa-source-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  color: #6a7977;
+  font-size: 10.5px;
+}
+
+.pa-source p {
+  margin: 2px 0 0;
+  color: #8a9896;
+  font-size: 9.5px;
+  line-height: 1.55;
+}
+
+.pa-src {
+  flex-shrink: 0;
+  padding: 4px 10px;
+  border-radius: 999px;
+  font-size: 9px;
+  font-weight: 850;
+  letter-spacing: 0.3px;
+  text-transform: uppercase;
+}
+
+.pa-src-rule {
+  border: 1px solid #d8d2ff;
+  background: #f0edff;
+  color: #5b4bc4;
+}
+
+.pa-src-ok {
+  border: 1px solid #c4e6d3;
+  background: #e8f8ef;
+  color: #237b4d;
+}
+
+.pa-src-warn {
+  border: 1px solid #f0cf9a;
+  background: #fff3df;
+  color: #a35f00;
+}
+
+.pa-src-off {
+  border: 1px solid #dbe2e1;
+  background: #eef2f2;
+  color: #667876;
+}
+
+.pa-disclaimer {
+  margin: 12px 0 0;
+  color: #8a9896;
+  font-size: 9.5px;
+  line-height: 1.6;
+}
+
+@media (max-width: 600px) {
+  .pa-card {
+    padding: 16px;
+  }
+
+  .pa-headline {
+    flex-wrap: wrap;
+  }
+
+  .pa-headline h3 {
+    font-size: 15px;
+  }
+
+  .pa-source-row {
+    flex-wrap: wrap;
+  }
+}

@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Worknefus AI</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body class="ws-landing-mode">
+
+  <div id="ws-shell">
+
+    <!-- SIDEBAR (tampil setelah peran dipilih) -->
+    <aside id="ws-sidebar" aria-label="Navigasi Worknefus AI">
+      <div class="ws-logo-side">Work<b>nefus</b> AI</div>
+      <div id="ws-peran" class="ws-peran-label"></div>
+
+      <nav id="ws-nav" aria-label="Menu agent"></nav>
+
+      <div class="ws-side-foot">
+        <button id="btn-data" class="sekunder" type="button">Lihat data sistem</button>
+        <div id="ws-ganti" class="ws-nav-item ws-kecil" role="button" tabindex="0">
+          Ganti peran
+        </div>
+      </div>
+    </aside>
+
+    <div id="ws-konten">
+
+      <!-- BAR ATAS HALAMAN AWAL -->
+      <div id="ws-landing-bar" class="ws-landing-bar">
+        <div class="ws-logo-teks">Work<b>nefus</b> AI</div>
+        <div class="ws-tagline">Platform staffing berbasis AI Agent</div>
+      </div>
+
+      <main>
+
+        <!-- HALAMAN AWAL: PILIH PERAN -->
+        <section id="ws-landing" class="ws-landing">
+          <div class="ws-hero">
+            <span class="ws-lencana">6 AI Agent terhubung</span>
+            <h2>Dari lowongan sampai evaluasi kinerja,<br>
+              <span>dikerjakan agent, diputuskan manusia.</span></h2>
+            <p>Pilih peran Anda. Setiap peran hanya melihat fitur yang relevan.</p>
+          </div>
+
+          <div class="ws-peran-grid">
+            <div class="ws-peran-kartu" data-peran="hr" role="button" tabindex="0" style="--c:#0e6b6f">
+              <span class="ws-ikon">HR</span>
+              <strong>HR Workspace</strong>
+              <span class="ws-desk">Untuk perusahaan dan HRD yang mengelola rekrutmen, karyawan, dan kinerja.</span>
+              <ul>
+                <li>Seleksi dan ranking kandidat</li>
+                <li>Jadwal interview dan tes</li>
+                <li>Payroll dan evaluasi kinerja</li>
+              </ul>
+              <em>Masuk sebagai HRD &rarr;</em>
+            </div>
+
+            <div class="ws-peran-kartu" data-peran="kandidat" role="button" tabindex="0" style="--c:#c2620a">
+              <span class="ws-ikon">CV</span>
+              <strong>Candidate Workspace</strong>
+              <span class="ws-desk">Untuk pencari kerja yang ingin mendaftar dan mengikuti tes kompetensi.</span>
+              <ul>
+                <li>Daftar dan unggah CV</li>
+                <li>Ikuti tes kompetensi</li>
+              </ul>
+              <em>Masuk sebagai Pencari Kerja &rarr;</em>
+            </div>
+
+            <div class="ws-peran-kartu" data-peran="showcase" role="button" tabindex="0" style="--c:#5b4bc4">
+              <span class="ws-ikon">AI</span>
+              <strong>Agent Showcase</strong>
+              <span class="ws-desk">Untuk demo dan penilaian: melihat keenam agent beserta input dan outputnya.</span>
+              <ul>
+                <li>Enam agent bisa dibuka satu per satu</li>
+                <li>Alur antar-agent terlihat</li>
+                <li>Sumber aturan atau LLM ditandai</li>
+              </ul>
+              <em>Buka Demo Agent &rarr;</em>
+            </div>
+          </div>
+        </section>
+
+        <!-- RINGKASAN AGENT (dibuat oleh app.js) -->
+        <section id="kartu" class="kartu" hidden></section>
+
+        <!-- HALAMAN SATU AGENT -->
+        <section id="panel" hidden>
+          <button id="kembali" class="sekunder">
+            &larr; Semua agent
+          </button>
+
+          <h2 id="judul">Worknefus AI Workspace</h2>
+          <p id="deskripsi">
+            Pilih agent untuk menggunakan formulir khusus.
+          </p>
+
+          <div id="workspace" class="workspace">
+
+            <!-- PANEL FORM DINAMIS -->
+            <section id="form-card" class="surface form-card">
+              <div class="surface-heading">
+                <div>
+                  <h3 id="form-heading">Formulir Agent</h3>
+                  <p id="form-description">
+                    Pilih agent untuk menampilkan formulir yang sesuai.
+                  </p>
+                </div>
+              </div>
+
+              <nav id="menu"></nav>
+
+              <form id="form"></form>
+
+              <!-- Pesan hasil proses formulir -->
+              <div id="hasil" aria-live="polite"></div>
+            </section>
+
+            <!-- HASIL AGENT (enam tab) DAN ASISTEN CHAT -->
+            <section id="chat-card" class="surface chat-card">
+
+              <div class="surface-heading chat-heading">
+                <div>
+                  <span id="chat-title">Worknefus AI Assistant</span>
+                  <p>
+                    Hasil agent tampil di tab di bawah. Asisten chat tersedia
+                    di tab terakhir.
+                  </p>
+                </div>
+
+                <span class="status-online">
+                  <i></i> Siap membantu
+                </span>
+              </div>
+
+              <!-- NAVIGASI TAB (disembunyikan di tampilan baru; dipakai app.js) -->
+              <nav id="agent-tabs" class="agent-tabs" aria-label="Navigasi hasil agent">
+                <button type="button" class="tab-agent" data-tab="customer_support">
+                  Customer Support
+                </button>
+
+                <button type="button" class="tab-agent" data-tab="recruitment">
+                  Recruitment
+                </button>
+
+                <button type="button" class="tab-agent" data-tab="scheduling">
+                  Scheduling
+                </button>
+
+                <button type="button" class="tab-agent" data-tab="assessment">
+                  Assessment
+                </button>
+
+                <button type="button" class="tab-agent" data-tab="workforce_payroll">
+                  Workforce &amp; Payroll
+                </button>
+
+                <button type="button" class="tab-agent" data-tab="performance">
+                  Performance
+                </button>
+
+                <button type="button" class="tab-agent aktif" data-tab="chat">
+                  Asisten Chat
+                </button>
+              </nav>
+
+              <!-- TAB CHAT -->
+              <div id="tab-chat" class="agent-tab-content aktif">
+                <div id="chat-messages"
+                     class="chat-messages"
+                     aria-live="polite">
+                  <div class="chat-bubble assistant">
+                    <span class="chat-sender">Worknefus AI Assistant</span>
+                    Halo! Saya siap membantu kebutuhan perusahaan dan pencari kerja.
+                    Silakan sampaikan permintaanmu. Saya akan mengarahkan tugas
+                    kepada agent yang sesuai.
+                  </div>
+                </div>
+
+                <form id="chat-form" class="chat-composer">
+                  <textarea
+                    id="chat-input"
+                    rows="1"
+                    placeholder="Tulis pertanyaan atau kebutuhanmu..."
+                    aria-label="Pesan untuk Worknefus AI">
+                  </textarea>
+
+                  <button id="chat-send" type="submit">
+                    Kirim
+                  </button>
+                </form>
+
+                <p class="chat-note">
+                  Hindari mengirimkan kata sandi atau informasi rahasia.
+                </p>
+              </div>
+
+              <!-- TAB HASIL CUSTOMER SUPPORT -->
+              <div id="tab-customer_support" class="agent-tab-content" hidden>
+                <div class="result-heading">
+                  <h3>Hasil Customer Support</h3>
+                  <p>Informasi pendaftaran perusahaan dan pencari kerja.</p>
+                </div>
+                <div id="hasil-customer_support" class="result-content">
+                  <p>Belum ada hasil Customer Support.</p>
+                </div>
+              </div>
+
+              <!-- TAB HASIL RECRUITMENT -->
+              <div id="tab-recruitment" class="agent-tab-content" hidden>
+                <div class="result-heading">
+                  <h3>Hasil Recruitment</h3>
+                  <p>Informasi job order, seleksi, dan kandidat terpilih.</p>
+                </div>
+                <div id="hasil-recruitment" class="result-content">
+                  <p>Belum ada hasil Recruitment.</p>
+                </div>
+              </div>
+
+              <!-- TAB HASIL SCHEDULING -->
+              <div id="tab-scheduling" class="agent-tab-content" hidden>
+                <div class="result-heading">
+                  <h3>Hasil Scheduling</h3>
+                  <p>Rekomendasi jadwal, ketersediaan waktu, dan konfirmasi kegiatan.</p>
+                </div>
+                <div id="hasil-scheduling" class="result-content">
+                  <p>Belum ada hasil Scheduling.</p>
+                </div>
+              </div>
+
+              <!-- TAB HASIL ASSESSMENT -->
+              <div id="tab-assessment" class="agent-tab-content" hidden>
+                <div class="result-heading">
+                  <h3>Hasil Assessment &amp; Training</h3>
+                  <p>Hasil tes, penilaian kompetensi, dan rekomendasi pelatihan.</p>
+                </div>
+                <div id="hasil-assessment" class="result-content">
+                  <p>Belum ada hasil Assessment &amp; Training.</p>
+                </div>
+              </div>
+
+              <!-- TAB HASIL WORKFORCE & PAYROLL -->
+              <div id="tab-workforce_payroll" class="agent-tab-content" hidden>
+                <div class="result-heading">
+                  <h3>Hasil Workforce &amp; Payroll</h3>
+                  <p>Informasi karyawan, absensi, dan rekapitulasi penggajian.</p>
+                </div>
+                <div id="hasil-workforce_payroll" class="result-content">
+                  <p>Belum ada hasil Workforce &amp; Payroll.</p>
+                </div>
+              </div>
+
+              <!-- TAB HASIL PERFORMANCE -->
+              <div id="tab-performance" class="agent-tab-content" hidden>
+                <div class="result-heading">
+                  <h3>Hasil Performance &amp; Redeployment</h3>
+                  <p>Evaluasi kinerja, aspek yang perlu diperbaiki, dan penempatan ulang.</p>
+                </div>
+                <div id="hasil-performance" class="result-content">
+                  <p>Belum ada hasil Performance &amp; Redeployment.</p>
+                </div>
+              </div>
+
+            </section>
+          </div>
+        </section>
+
+      </main>
+    </div>
+  </div>
+
+  <!-- DATA SISTEM -->
+  <dialog id="dlg">
+    <div class="dlg-kepala">
+      <h2>Data sistem</h2>
+
+      <nav id="tab">
+        <button data-t="job_orders">Job order</button>
+        <button data-t="candidates">Kandidat</button>
+        <button data-t="jadwal">Jadwal</button>
+        <button data-t="blok_sibuk">Blok sibuk</button>
+      </nav>
+
+      <button id="tutup" class="sekunder">Tutup</button>
+    </div>
+
+    <div id="tabel" class="tabel"></div>
+  </dialog>
+
+  <script src="/static/app.js?v=3"></script>
+  <script src="/static/performance.js"></script>
+  <script src="/static/payroll_ai.js"></script>
+  <script src="/static/workspace.js"></script>
+</body>
+</html>
